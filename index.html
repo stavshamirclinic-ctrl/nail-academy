@@ -1,0 +1,1260 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>חוברת קורס מתחילות · Stav Shamir Nail Academy</title>
+<meta name="description" content="החוברת הדיגיטלית של קורס המתחילות: מניקור לק ג׳ל על ציפורן טבעית.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stav Shamir Nail Academy">
+<meta property="og:title" content="חוברת קורס מתחילות · Stav Shamir Nail Academy">
+<meta property="og:description" content="החוברת הדיגיטלית של קורס המתחילות: מניקור לק ג׳ל על ציפורן טבעית.">
+<meta property="og:image" content="https://stavshamirclinic-ctrl.github.io/nail-academy/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://stavshamirclinic-ctrl.github.io/nail-academy/">
+<meta property="og:locale" content="he_IL">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://stavshamirclinic-ctrl.github.io/nail-academy/og.jpg">
+<link rel="icon" href="img/s-mark.png">
+<link rel="apple-touch-icon" href="img/s-mark.png">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Hebrew:wght@200;300;400;500;600&display=swap">
+<style>
+/* Layout: clinical-editorial. Full-bleed photo cover, then each lesson as a clean column of numbered topics; real photos and video slots, no drawn illustrations. */
+:root{
+  --bg:#FFFFFF;
+  --soft:#F4F4F1;
+  --ink:#111110;
+  --muted:#6B6A64;
+  --olive:#55633F;
+  --line:#E3E2DD;
+  --warn:#9A3324;
+  --video:#151513;
+  --font:"IBM Plex Sans Hebrew","Heebo","Arial Hebrew",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0F0F0E;--soft:#191917;--ink:#F1F0EC;--muted:#9C9B94;--olive:#A6B489;--line:#2A2A27;--warn:#E3907E;--video:#000;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0F0F0E;--soft:#191917;--ink:#F1F0EC;--muted:#9C9B94;--olive:#A6B489;--line:#2A2A27;--warn:#E3907E;--video:#000;color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.book{direction:rtl}
+.wrap{max-width:1120px;margin-inline:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.col{max-width:760px}
+h1,h2,h3,h4{margin:0;font-weight:300;line-height:1.15;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,48px);letter-spacing:-.01em}
+h3{font-size:clamp(22px,2.6vw,27px);font-weight:400}
+h4{font-size:19px;font-weight:500}
+p{margin:0}
+.label{font-size:12.5px;font-weight:600;letter-spacing:.14em;color:var(--olive)}
+.muted{color:var(--muted)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--olive);outline-offset:3px}
+img{display:block}
+
+/* bar */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:12px;height:58px}
+.medal{width:34px;height:34px;border-radius:50%;background:#F7F7F4;display:grid;place-items:center;flex:none;overflow:hidden;border:1px solid var(--line)}
+.medal img{width:21px}
+.brand{margin-inline-end:auto;font-size:13px;font-weight:500;letter-spacing:.12em;direction:ltr;text-align:right}
+.brand small{display:block;font-size:11px;letter-spacing:.02em;color:var(--muted);direction:rtl;font-weight:400}
+.btn{border:1px solid var(--ink);background:transparent;border-radius:999px;padding:7px 18px;font-size:14px;font-weight:500;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.progress{position:absolute;inset:auto 0 -1px 0;height:2px}
+.progress i{display:block;height:100%;width:0;background:var(--olive)}
+
+/* drawer */
+.drawer{position:fixed;inset:0;z-index:20;display:grid;grid-template-columns:min(440px,90vw) 1fr;direction:rtl}
+.drawer[hidden]{display:none}
+body{margin:0}
+.drawer .panel{background:var(--bg);padding:calc(env(safe-area-inset-top,0px) + 28px) 28px 28px;overflow:auto;animation:slide .3s ease}
+.drawer .scrim{background:rgba(10,10,10,.4);border:0;cursor:pointer}
+@keyframes slide{from{transform:translateX(30px);opacity:.3}}
+.toc{list-style:none;margin:20px 0 0;padding:0}
+.toc a{display:grid;grid-template-columns:44px 1fr;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+.toc .n{font-size:13px;font-weight:600;color:var(--olive);letter-spacing:.08em;padding-top:4px}
+.toc b{font-weight:400;font-size:18px}
+.toc small{display:block;color:var(--muted);font-size:13.5px}
+
+/* hero */
+.hero{position:relative;height:min(88vh,820px);min-height:520px;overflow:hidden;background:#222}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;animation:settle 2.4s cubic-bezier(.2,.7,.2,1) both}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.72))}
+.hero .wrap{position:absolute;inset:auto 0 0 0;z-index:1;color:#fff;padding-block:0 56px}
+.hero .label{color:#DDE3CF;direction:ltr;text-align:right;display:block}
+.hero h1{font-size:clamp(56px,10vw,120px);font-weight:200;letter-spacing:-.02em;margin-top:6px;animation:up 1.1s .2s cubic-bezier(.2,.7,.2,1) both}
+.hero p{font-size:clamp(17px,2vw,21px);font-weight:300;opacity:.92;margin-top:10px;animation:up 1.1s .35s cubic-bezier(.2,.7,.2,1) both}
+.hero .facts{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap;animation:up 1.1s .5s cubic-bezier(.2,.7,.2,1) both}
+.hero .facts div{border-top:1px solid rgba(255,255,255,.5);padding-top:8px}
+.hero .facts b{display:block;font-size:30px;font-weight:200;line-height:1.1}
+.hero .facts span{font-size:13px;opacity:.85}
+@keyframes settle{from{transform:scale(1.08)}}
+@keyframes up{from{opacity:0;transform:translateY(18px)}}
+
+/* generic sections */
+section{scroll-margin-top:70px}
+.block{padding-block:84px;border-bottom:1px solid var(--line)}
+.intro2{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.intro2 img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.letter p{font-size:19px;font-weight:300;margin-top:14px}
+.sign{font-size:28px;font-weight:200;margin-top:22px;letter-spacing:.02em}
+.legal{font-size:12.5px;color:var(--muted);margin-top:26px}
+
+/* map */
+.map-grid{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--ink);margin-top:36px}
+.map-card{padding:20px 18px 22px 0;border-inline-start:1px solid var(--line);text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:10px;padding-inline-start:18px;transition:background .25s}
+.map-card:first-child{border-inline-start:0;padding-inline-start:0}
+.map-card:hover{background:var(--soft)}
+.map-card .n{font-size:13px;font-weight:600;color:var(--olive);letter-spacing:.1em}
+.map-card b{font-weight:400;font-size:17px;line-height:1.4}
+.meter{height:2px;background:var(--line);margin-top:auto}
+.meter i{display:block;height:100%;width:0;background:var(--olive);transition:width .5s}
+.map-card small{font-size:12.5px;color:var(--muted)}
+
+/* lesson opener */
+.opener{padding-block:110px 0}
+.opener .top{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end}
+.opener .num{font-size:clamp(90px,16vw,190px);font-weight:200;line-height:.75;color:var(--olive);letter-spacing:-.04em}
+.opener h2{font-size:clamp(40px,6.4vw,74px);font-weight:200;margin-top:10px}
+.learn{display:flex;flex-wrap:wrap;gap:0;margin-top:28px;border-top:1px solid var(--line)}
+.learn span{font-size:14.5px;padding:10px 0;margin-inline-end:28px;color:var(--muted)}
+.opener figure{margin:44px 0 0}
+.opener figure img{width:100%;aspect-ratio:21/9;object-fit:cover}
+.opener figcaption{font-size:clamp(19px,2.2vw,23px);font-weight:300;margin-top:16px;max-width:46ch}
+.opener figcaption small{display:block;font-size:13px;color:var(--muted);margin-top:4px}
+
+/* topics */
+.topic{display:grid;grid-template-columns:220px 1fr;gap:56px;padding-block:72px;border-bottom:1px solid var(--line)}
+.topic > aside{position:sticky;top:90px;align-self:start}
+.topic > aside .idx{font-size:13px;font-weight:600;letter-spacing:.1em;color:var(--olive)}
+.topic > aside h3{margin-top:8px}
+.topic .body{display:grid;gap:18px;min-width:0}
+.topic .body > p{max-width:66ch}
+.topic ul,.topic ol{margin:0;padding-inline-start:20px;display:grid;gap:8px;max-width:66ch}
+.topic li::marker{color:var(--olive)}
+.updated{display:inline-block;font-size:11.5px;font-weight:600;letter-spacing:.04em;color:var(--olive);border:1px solid var(--olive);border-radius:999px;padding:0 9px;margin-inline-start:8px;vertical-align:2px;white-space:nowrap}
+
+/* callouts */
+.must{border:1px solid var(--ink);border-radius:10px;padding:18px 20px;max-width:66ch}
+.must .t{font-size:12.5px;font-weight:600;letter-spacing:.12em;display:block;margin-bottom:4px}
+.must.red{border-color:var(--warn)}
+.must.red .t{color:var(--warn)}
+.tip{border-inline-start:2px solid var(--olive);padding:2px 18px;max-width:66ch}
+.tip .t{font-size:12.5px;font-weight:600;letter-spacing:.12em;color:var(--olive);display:block}
+
+/* photos */
+.ph{margin:0}
+.ph img{width:100%;object-fit:cover;background:var(--soft)}
+.ph figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+.ph-row{display:grid;gap:12px}
+.ph-row.c2{grid-template-columns:1fr 1fr}
+.ph-row.c3{grid-template-columns:repeat(3,1fr)}
+.ph-row.c6{grid-template-columns:repeat(6,1fr)}
+.ph-row img{aspect-ratio:3/4}
+.ph-row.wide img{aspect-ratio:4/3}
+
+/* video */
+.videos{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.videos.c3{grid-template-columns:repeat(3,1fr)}
+.video{position:relative;aspect-ratio:16/9;background:var(--video);color:#F1F0EC;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:16px 18px;text-decoration:none;border-radius:6px}
+.video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.videos > :only-child{grid-column:1/-1;max-width:640px}
+.videos.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,32%);grid-template-columns:none;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.videos.rail .video{scroll-snap-align:start}
+.video .play{position:absolute;top:14px;left:14px;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.7);display:grid;place-items:center;transition:transform .3s,background .3s}
+.video .play::after{content:"";border-style:solid;border-width:8px 0 8px 13px;border-color:transparent transparent transparent #F1F0EC;margin-left:3px}
+.video:hover .play{transform:scale(1.06);background:rgba(255,255,255,.08)}
+.video b{font-weight:400;font-size:16px;position:relative}
+.video small{font-size:12px;opacity:.7;position:relative}
+.video .soon{position:absolute;top:16px;right:16px;font-size:11px;font-weight:600;letter-spacing:.08em;color:#C9D2B6}
+.video.big{grid-column:1/-1}
+.watch{display:flex;align-items:baseline;gap:14px;margin-top:10px}
+.watch .label{flex:none}
+.watch hr{flex:1;border:0;border-top:1px solid var(--line)}
+
+/* tables */
+.scroll-x{overflow-x:auto;max-width:100%}
+table.t{width:100%;border-collapse:collapse;font-size:16px;min-width:520px}
+table.t th{font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--muted);text-align:right;padding:10px 12px 10px 0;border-bottom:1px solid var(--ink)}
+table.t td{padding:13px 12px 13px 0;border-bottom:1px solid var(--line);vertical-align:top}
+table.t td.v{font-variant-numeric:tabular-nums;font-weight:500;white-space:nowrap}
+table.t tr{transition:opacity .3s,background .3s}
+table.t tr.dim{opacity:.28}
+table.t tr.hit{background:var(--soft)}
+.yes{color:var(--olive);font-weight:600}
+.no{color:var(--muted)}
+
+/* segmented */
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;flex-wrap:wrap}
+.seg button{border:0;background:none;padding:7px 16px;border-radius:999px;cursor:pointer;font-size:14.5px}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+
+/* defs list */
+dl.defs{margin:0;display:grid;grid-template-columns:160px 1fr;border-top:1px solid var(--line);max-width:760px}
+dl.defs dt,dl.defs dd{padding:14px 0;border-bottom:1px solid var(--line);margin:0}
+dl.defs dt{font-weight:500}
+
+/* stepper */
+.stepper{display:grid;grid-template-columns:270px 1fr;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.steps{list-style:none;margin:0;padding:8px;border-inline-end:1px solid var(--line);display:grid;gap:2px;counter-reset:s}
+.steps button{width:100%;text-align:right;background:none;border:0;padding:9px 12px;border-radius:6px;cursor:pointer;display:grid;grid-template-columns:28px 1fr;font-size:15px}
+.steps button::before{counter-increment:s;content:counter(s,decimal-leading-zero);color:var(--olive);font-size:12.5px;font-weight:600;padding-top:3px}
+.steps button[aria-pressed="true"]{background:var(--soft);font-weight:500}
+.stepv{padding:28px;display:flex;flex-direction:column;gap:12px;justify-content:center}
+.stepv .big{font-size:84px;font-weight:200;line-height:.8;color:var(--olive)}
+.stepv h4{font-size:26px;font-weight:300}
+.stepv p{animation:fd .35s ease}
+@keyframes fd{from{opacity:.2}}
+.stepnav{display:flex;gap:8px;margin-top:6px}
+
+/* accordion */
+details.acc{border-bottom:1px solid var(--line);max-width:760px}
+details.acc:first-of-type{border-top:1px solid var(--line)}
+details.acc summary{cursor:pointer;list-style:none;padding:16px 0;display:flex;justify-content:space-between;gap:12px;font-size:18px}
+details.acc summary::-webkit-details-marker{display:none}
+details.acc summary::after{content:"+";color:var(--olive);font-size:22px;line-height:1;transition:transform .3s;font-weight:300}
+details.acc[open] summary::after{transform:rotate(45deg)}
+details.acc .in{padding:0 0 18px;display:grid;gap:8px;color:var(--muted)}
+
+/* no-go */
+.nogo{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--warn)}
+.nogo div{padding:16px 16px 18px 0;border-bottom:1px solid var(--line)}
+.nogo b{display:block;font-weight:500;color:var(--warn)}
+.nogo span{font-size:14.5px;color:var(--muted)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink)}
+.stats div{padding:18px 18px 0 0}
+.stats b{display:block;font-size:46px;font-weight:200;line-height:1;color:var(--olive);font-variant-numeric:tabular-nums}
+.stats span{font-size:14px;color:var(--muted)}
+
+/* practice */
+.practice{display:grid;gap:40px}
+.q{border-top:1px solid var(--line);padding-top:18px}
+.q h4{margin-bottom:12px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 18px;cursor:pointer;transition:all .2s;font-size:15.5px;text-align:right}
+.opt:hover{border-color:var(--ink)}
+.opt.right{background:var(--olive);border-color:var(--olive);color:var(--bg)}
+.opt.wrong{border-color:var(--warn);color:var(--warn)}
+.why{margin-top:10px;font-size:15px;color:var(--muted);min-height:1em}
+.score{font-size:22px;font-weight:300}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.check{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.check input{appearance:none;width:20px;height:20px;border:1px solid var(--ink);border-radius:4px;flex:none;margin-top:4px;display:grid;place-items:center;cursor:pointer}
+.check input:checked{background:var(--olive);border-color:var(--olive)}
+.check input:checked::after{content:"";width:5px;height:10px;border:solid var(--bg);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+textarea{width:100%;min-height:210px;border:1px solid var(--line);border-radius:8px;background:var(--soft);padding:14px 16px;font:inherit;font-size:16px;color:var(--ink);resize:vertical;direction:rtl}
+textarea:focus{outline:none;border-color:var(--olive)}
+.saved{font-size:12.5px;color:var(--muted);margin-top:6px;min-height:1em}
+
+/* end */
+.end{position:relative;overflow:hidden;background:#111}
+.end img{width:100%;height:520px;object-fit:cover;opacity:.55}
+.end .wrap{position:absolute;inset:auto 0 0 0;color:#fff;padding-block:0 56px}
+.end h2{font-weight:200;font-size:clamp(36px,5vw,60px)}
+.foot{padding-block:34px 50px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;color:var(--muted);font-size:14px}
+.foot .phone{font-size:22px;font-weight:300;color:var(--ink);direction:ltr;unicode-bidi:isolate}
+.sources{font-size:13px;color:var(--muted)}
+.sources a{color:inherit}
+
+/* diagrams */
+.diagram{margin:0;border:1px solid var(--line);border-radius:10px;padding:22px 18px 14px;background:var(--bg)}
+.diagram svg{width:100%;height:auto;display:block}
+.diagram figcaption{font-size:13px;color:var(--muted);text-align:center;margin-top:6px}
+.dg path,.dg ellipse{fill:none;stroke:var(--ink);stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round}
+.dg .skin{fill:var(--soft)}
+.dg .plate{fill:var(--bg)}
+.dg .free{fill:var(--soft);stroke-dasharray:3 3}
+.dg .lunula{fill:color-mix(in srgb,var(--olive) 14%,var(--bg));stroke:var(--olive)}
+.dg .cut{stroke:var(--olive);stroke-width:3}
+.dg .fold{stroke-width:1}
+.dg .wall{stroke-width:1;stroke-dasharray:2 4}
+.dg .plate-side{stroke-width:5;stroke:var(--ink)}
+.dg .bed{stroke:var(--olive);stroke-width:4;opacity:.45}
+.dg .matrix{fill:color-mix(in srgb,var(--olive) 28%,var(--bg));stroke:var(--olive)}
+.dg .hypo{fill:color-mix(in srgb,var(--olive) 20%,var(--bg));stroke:var(--olive)}
+.lbl path{stroke:var(--muted);stroke-width:.8;fill:none}
+.lbl text{font-family:var(--font);font-size:15px;fill:var(--ink);text-anchor:end;direction:ltr;unicode-bidi:plaintext}
+.lbl text.s{text-anchor:start}
+.lbl text.m{text-anchor:middle}
+.structs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.structs figure{margin:0;border:1px solid var(--line);border-radius:10px;padding:14px 12px 12px}
+.structs svg{width:100%;height:auto;display:block}
+.structs figcaption{font-size:14px;font-weight:500;margin-top:6px}
+.structs small{display:block;font-weight:400;color:var(--muted);font-size:13px}
+.st-nail{fill:none;stroke:var(--ink);stroke-width:5;stroke-linecap:round}
+.st-fix{fill:none;stroke:var(--olive);stroke-width:2;stroke-dasharray:5 4}
+.st-skin{fill:var(--soft);stroke:var(--line)}
+.st-apex{fill:var(--olive)}
+.form-copy{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.form-copy pre{margin:0;padding:18px 20px;white-space:pre-wrap;font-family:var(--font);font-size:15.5px;line-height:1.8;background:var(--soft);max-height:340px;overflow:auto}
+.form-copy .bar2{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-top:1px solid var(--line);gap:10px;flex-wrap:wrap}
+.form-copy .bar2 span{font-size:13px;color:var(--muted)}
+.log{width:100%;border-collapse:collapse;font-size:15px;min-width:480px}
+.log th{font-size:12px;font-weight:600;letter-spacing:.08em;color:var(--muted);text-align:right;padding:8px 6px;border-bottom:1px solid var(--ink)}
+.log td{border-bottom:1px solid var(--line);padding:2px 4px}
+.log input{width:100%;border:0;background:transparent;font:inherit;color:var(--ink);padding:8px 2px}
+.log input:focus{outline:none;background:var(--soft)}
+
+.alarm{border:2px solid var(--warn);border-radius:12px;padding:22px 24px;display:flex;align-items:center;gap:18px;max-width:66ch}
+.alarm b{font-size:clamp(28px,4vw,40px);font-weight:600;color:var(--warn);line-height:1.1;white-space:nowrap}
+.alarm span{font-size:16px}
+.figs{display:grid;gap:12px;grid-template-columns:repeat(4,1fr);align-items:start}
+.figs.c2{grid-template-columns:1fr 1fr}
+.figs.c3{grid-template-columns:repeat(3,1fr)}
+.figs figure{margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff}
+.figs img{width:100%;display:block;object-fit:contain;aspect-ratio:1;background:#fff}
+.figs.photo img{object-fit:cover;aspect-ratio:3/4}
+.figs figcaption{font-size:13.5px;padding:8px 10px;color:var(--ink);background:var(--bg);border-top:1px solid var(--line)}
+.wide-fig{margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff}
+.wide-fig img{width:100%;display:block}
+.wide-fig figcaption{font-size:13.5px;padding:8px 12px;background:var(--bg);border-top:1px solid var(--line)}
+@media (max-width:880px){.figs,.figs.c3{grid-template-columns:1fr 1fr}}
+
+/* marquee band */
+.band{border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;padding-block:16px;direction:ltr}
+.band .track{display:inline-flex;gap:46px;animation:marq 48s linear infinite;padding-inline-start:46px}
+.band span{font-size:15px;font-weight:300;color:var(--muted);direction:rtl}
+.band span::after{content:"·";color:var(--olive);margin-inline-start:46px}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* kit */
+.kit{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(230px,1fr);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.kit > div{scroll-snap-align:start;border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.kit > div:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.08)}
+.kit .pic{aspect-ratio:1;background:var(--soft);display:grid;place-items:center;position:relative;overflow:hidden}
+.kit .pic span{font-size:12px;color:var(--muted);letter-spacing:.06em}
+.kit .pic::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-100%);animation:shine 3.6s ease-in-out infinite}
+@keyframes shine{60%,100%{transform:translateX(100%)}}
+.kit .tx{padding:14px 16px 18px;display:grid;gap:4px}
+.kit .cat{font-size:11.5px;font-weight:600;letter-spacing:.12em;color:var(--olive)}
+.kit b{font-weight:500;font-size:16.5px}
+.kit small{font-size:14px;color:var(--muted);line-height:1.55}
+.coupon{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border:1px dashed var(--olive);border-radius:8px;padding:16px 20px}
+.coupon b{font-size:22px;font-weight:300;letter-spacing:.14em;direction:ltr}
+
+/* motion */
+.video .play::before{content:"";position:absolute;inset:-1px;border-radius:50%;border:1px solid rgba(255,255,255,.6);animation:ring 2.4s ease-out infinite}
+@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(1.7);opacity:0}}
+.ph-row img,.ph img,.intro2 img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.ph-row{overflow:hidden}
+.ph-row img:hover{transform:scale(1.04)}
+.map-card .n{transition:letter-spacing .3s}
+.map-card:hover .n{letter-spacing:.24em}
+.opt,.btn{transition:transform .15s,background .2s,color .2s,border-color .2s}
+a.btn{text-decoration:none;color:var(--ink);display:inline-block}
+a.btn:hover{color:var(--bg)}
+.opt:active,.btn:active{transform:scale(.97)}
+@supports (animation-timeline: view()){
+  .opener figure img,.intro2 img,.ph > img,.end img{animation:unmask linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+  @keyframes unmask{from{clip-path:inset(9% 7% 9% 7%);transform:scale(1.06)}to{clip-path:inset(0 0 0 0);transform:none}}
+  .opener .num{animation:drift linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
+  @keyframes drift{from{transform:translateY(50px)}to{transform:translateY(-50px)}}
+  .topic > aside,.topic .body > *{animation:riseIn linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+  @keyframes riseIn{from{opacity:0;transform:translateY(26px)}}
+  .meter i{animation:none}
+}
+
+@media (max-width:880px){
+  .intro2,.topic,.duo,.stepper,.opener .top{grid-template-columns:1fr}
+  .topic{gap:18px;padding-block:56px}
+  .topic > aside{position:static}
+  .map-grid{grid-template-columns:1fr 1fr}
+  .map-card{border-inline-start:0;padding-inline-start:0;border-bottom:1px solid var(--line)}
+  .videos,.videos.c3{grid-template-columns:1fr}
+  .ph-row.c6{grid-template-columns:repeat(3,1fr)}
+  .nogo,.stats{grid-template-columns:1fr}
+  .steps{border-inline-end:0;border-bottom:1px solid var(--line)}
+  dl.defs{grid-template-columns:1fr}
+  dl.defs dt{border-bottom:0;padding-bottom:0}
+  .opener .num{font-size:110px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+
+<div class="book">
+
+<header class="bar">
+  <div class="wrap">
+    <div class="medal"><img src="img/s-mark.png" alt=""></div>
+    <div class="brand">STAV SHAMIR NAIL ACADEMY<small>חוברת קורס מתחילות</small></div>
+    <button class="btn" id="menuBtn" aria-expanded="false">תוכן</button>
+  </div>
+  <div class="progress"><i id="prog"></i></div>
+</header>
+
+<div class="drawer" id="drawer" hidden>
+  <nav class="panel" aria-label="תוכן החוברת">
+    <div class="label">תוכן החוברת</div>
+    <ul class="toc">
+      <li><a href="#welcome"><span class="n">00</span><span><b>שלום!</b><small>מכתב פתיחה</small></span></a></li>
+      <li><a href="#lesson-1"><span class="n">01</span><span><b>חשיפה למקצוע</b><small>אנטומיה · מניקור · שיוף · מריחה · הסרה · טופים</small></span></a></li>
+      <li><a href="#lesson-2"><span class="n">02</span><span><b>חיטוי ועיקור</b><small>ניקוי · חיטוי · עיקור · מה החוק דורש</small></span></a></li>
+      <li><a href="#lesson-3"><span class="n">03</span><span><b>מבנה אנטומי</b><small>תיקון מבנה · חוקיות · בליק ואפקס · צילום</small></span></a></li>
+      <li><a href="#lesson-4"><span class="n">04</span><span><b>תופעות, בטיחות ואלרגיות</b><small>HEMA · TPO · מתי לא מטפלים · שאלון ללקוחה · הבריאות שלך</small></span></a></li>
+      <li><a href="#lesson-5"><span class="n">05</span><span><b>העשרה</b><small>ביטחון עצמי · ניהול זמן · העסק הראשון · שיווק</small></span></a></li>
+    </ul>
+  </nav>
+  <button class="scrim" id="scrim" aria-label="סגירה"></button>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <img src="img/pro/hero.jpg" alt="תלמידות עובדות בסטודיו של סתיו שמיר">
+  <div class="wrap">
+    <span class="label">STAV SHAMIR NAIL ACADEMY</span>
+    <h1>קורס מתחילות</h1>
+    <p>מניקור לק ג׳ל על ציפורן טבעית · החוברת הדיגיטלית</p>
+    <div class="facts">
+      <div><b>4</b><span>מפגשים בסטודיו</span></div>
+      <div><b>5</b><span>פרקים</span></div>
+      <div><b>+10</b><span>שנות ניסיון</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true"><div class="track" id="band"></div></div>
+
+<!-- WELCOME -->
+<section class="block" id="welcome">
+  <div class="wrap intro2">
+    <div class="letter">
+      <span class="label">מכתב פתיחה</span>
+      <h2 style="margin-top:10px">שלום!</h2>
+      <p>אני סתיו שמיר, כבר יותר מ-10 שנים בתחום הציפורניים. המטרה שלי היא לבנות לך קריירה מצליחה בתחום.</p>
+      <p>אני ואת ביחד, יד ביד, נבנה לך קריירה מ-0. אלמד אותך לא רק על ציפורניים, אלא גם על עצמך, על מוטיבציה ואמונה עצמית, ואתן לך כלים כדי שהעסק החדש שלך יצליח.</p>
+      <p>אני מאמינה בך. בואי נתחיל את המסע יחד.</p>
+      <div class="sign">סתיו</div>
+      <p class="legal">החוברת מוגנת בזכויות יוצרים. אין לשכפל, להעתיק, לצלם, להקליט, לתרגם, לאחסן במאגר מידע, לשדר או לקלוט בכל דרך או אמצעי.</p>
+    </div>
+    <img src="img/pro/welcome.jpg" alt="סתיו שמיר בסטודיו" style="object-position:58% 30%">
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="block" id="map">
+  <div class="wrap">
+    <span class="label">מפת הקורס</span>
+    <h2 style="margin-top:10px">ארבעה מפגשים, צעד אחר צעד</h2>
+    <p class="muted" style="margin-top:10px;max-width:60ch">בסוף כל שיעור: שאלות לבדיקה עצמית, רשימת "מה אני כבר יודעת" ומקום להערות שלך. ההתקדמות נשמרת אצלך במכשיר.</p>
+    <div class="map-grid">
+      <a class="map-card" href="#lesson-1"><span class="n">01</span><b>חשיפה למקצוע ולעולם הציפורניים</b><div class="meter"><i id="m1"></i></div><small id="m1t"></small></a>
+      <a class="map-card" href="#lesson-2"><span class="n">02</span><b>חיטוי ועיקור כלים וסביבת עבודה</b><div class="meter"><i id="m2"></i></div><small id="m2t"></small></a>
+      <a class="map-card" href="#lesson-3"><span class="n">03</span><b>מבנה אנטומי והשלמת ציפורן שבורה</b><div class="meter"><i id="m3"></i></div><small id="m3t"></small></a>
+      <a class="map-card" href="#lesson-4"><span class="n">04</span><b>תופעות, בטיחות ואלרגיות</b><div class="meter"><i id="m4"></i></div><small id="m4t"></small></a>
+      <a class="map-card" href="#lesson-5"><span class="n">05</span><b>העשרה: עבורך ועבור העסק</b><div class="meter"><i id="m5"></i></div><small id="m5t"></small></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LESSON 1 ============ -->
+<section class="opener" id="lesson-1">
+  <div class="wrap">
+    <div class="top"><div><span class="label">שיעור ראשון</span><h2>חשיפה למקצוע<br>ולעולם הציפורניים</h2></div><div class="num">01</div></div>
+    <div class="learn"><span>אנטומיית הציפורן</span><span>מניקור מכשירי</span><span>שיוף צורה</span><span>גריט</span><span>מריחה צמודה</span><span>הסרת ג׳ל</span><span>סוגי טופים</span></div>
+    <figure><img src="img/pro/l1.jpg" alt="תלמידות בעמדות העבודה בסטודיו"><figcaption>"כל החלומות יכולים להתגשם, אם רק נמצא את האומץ לפעול כדי להשיגם."<small>וולט דיסני</small></figcaption></figure>
+  </div>
+</section>
+
+<div class="wrap">
+<section class="topic" id="l1-anatomy">
+  <aside><div class="idx">1.1</div><h3>אנטומיית הציפורן</h3></aside>
+  <div class="body">
+    <p>ציפורן עשויה בעיקר מחלבון קשיח הקרוי <b>קרטין</b>, שניתן למצוא אותו גם בשיער ובעור. ציפורן היא בעצם תא מת, אך היא מיוצרת על ידי תאים חיים באצבעות. היא מתחילה את גדילתה מתחת לעור, יוצאת החוצה, והיא מונחת על מיטת הציפורן.</p>
+    <figure class="diagram">
+      <svg viewBox="-30 0 850 430" role="img" aria-label="אנטומיית הציפורן: מבט מלמעלה וחתך מהצד">
+        <g class="dg">
+          <!-- top view -->
+          <path class="skin" d="M110 425 V160 Q110 38 200 38 Q290 38 290 160 V425"/>
+          <path class="plate" d="M138 300 V118 Q138 60 200 60 Q262 60 262 118 V300 Q200 316 138 300Z"/>
+          <path class="free" d="M138 112 Q138 60 200 60 Q262 60 262 112 Q200 98 138 112Z"/>
+          <path class="lunula" d="M150 301 Q200 258 250 301 Q200 313 150 301Z"/>
+          <path class="cut" d="M142 295 Q200 308 258 295"/>
+          <path class="fold" d="M128 306 Q200 328 272 306"/>
+          <path class="wall" d="M130 300 V120 M270 300 V120"/>
+          <!-- side view -->
+          <path class="skin" d="M430 330 V232 Q430 212 452 209 L700 200 Q772 200 778 258 Q780 312 720 322 L430 340Z"/>
+          <path class="bed" d="M548 206 L758 200"/>
+          <ellipse class="matrix" cx="512" cy="222" rx="32" ry="11"/>
+          <path class="plate-side" d="M520 203 Q650 182 800 196"/>
+          <path class="fold" d="M492 210 Q512 194 534 199"/>
+          <ellipse class="hypo" cx="770" cy="214" rx="12" ry="7"/>
+        </g>
+        <g class="lbl">
+          <path d="M200 84 L104 84"/><text x="98" y="89">קצה חופשי</text>
+          <path d="M200 190 L104 190"/><text x="98" y="195">לוחית הציפורן</text>
+          <path d="M270 240 L338 240"/><text x="344" y="245" class="s">צלעה</text>
+          <path d="M196 292 L104 270"/><text x="98" y="275">סהרון</text>
+          <path d="M152 299 L104 334"/><text x="98" y="339">קוטיקולה</text>
+          <path d="M250 318 L338 362"/><text x="344" y="367" class="s">אפוניכיום</text>
+          <path d="M512 222 L512 392"/><text x="512" y="412" class="m">מטריקס</text>
+          <path d="M650 204 L650 392"/><text x="650" y="412" class="m">מיטת הציפורן</text>
+          <path d="M770 214 L770 150"/><text x="770" y="138" class="m">היפוניקיום</text>
+          <path d="M720 190 L720 120"/><text x="700" y="108" class="m">לוחית</text>
+        </g>
+      </svg>
+      <figcaption>מבט מלמעלה · חתך מהצד</figcaption>
+    </figure>
+    <dl class="defs">
+      <dt>קרטין</dt><dd>המרכיב העיקרי של הציפורן. קרטין הוא חלבון טבעי שהגוף שלנו מייצר, והוא המרכיב העיקרי של הציפורניים והשיער. תפקידו להעניק לציפורן חוזק, קשיחות וגמישות. לוחית הציפורן בנויה משכבות רבות של תאים עשירים הצמודים זה לזה. ניתן לדמות את מבנה הציפורן לקיר הבנוי מלבנים. ככל שהמבנה שלם ותקין, כך הציפורן חזקה ועמידה יותר. שיוף יתר פוגע בשכבות אלו ומחליש את הציפורן. מאחר שלוחית הציפורן אינה מסוגלת לשקם את עצמה, יש להמתין לצמיחה חדשה.</dd>
+      <dt>מטריקס</dt><dd>זהו שורש הציפורן. המטריקס אחראי על ייצור הקרטין, היווצרות תאי הציפורן וצמיחתה. הוא ממוקם בבסיס הציפורן, מתחת לעור ולחלק מלוחית הציפורן, והוא מכיל עצבים ונימי דם המספקים חמצן וחומרי הזנה לתאים. המטריקס קובע במידה רבה את צורת הציפורן, עובייה ורוחבה. פגיעה בו עלולה לגרום לעיוותים זמניים או קבועים בצמיחתה.</dd>
+      <dt>סהרון (לונולה)</dt><dd>האזור הבהיר בצורת חצי סהר בבסיס הציפורן, הגובל באזור הקוטיקולה ומהווה את חלקו הגלוי של המטריקס. באזור זה לעיתים הקוטיקולה צמודה ודבוקה מאוד. ככל שהסהרון גדול יותר, חלק גדול יותר מהמטריקס גלוי מתחת ללוחית. לכן חשוב לעבוד באזור זה בעדינות ובזהירות, ולהימנע משיוף יתר עמוק ומלחץ מיותר העלולים לפגוע במטריקס ובצמיחת הציפורן.</dd>
+      <dt>קוטיקולה</dt><dd>שכבת תאים מתים, לרוב שקופה, ולא תמיד נראית לעין. היא יושבת על לוחית הציפורן בבסיסה. היא מסייעת ביצירת מחסום הגנה מפני חדירת חיידקים ומזהמים. ניתן להסירה בעדינות במהלך המניקור, מבלי לפגוע בעור החי.</dd>
+      <dt>פטריגיום (Pterygium)</dt><dd>מונח המקובל בעולם המניקור לתיאור שאריות קוטיקולה הדבוקה בחוזקה ללוחית הציפורן, בעיקר באזור הסהרון ובצידי הציפורן. לעיתים ניתן להבחין בהן רק לאחר דחיפת הקוטיקולה. הסרתן מתבצעת בעדינות ובצורה מבוקרת, ומבלי לפגוע בשכבות הציפורן הטבעית. חשוב להבדיל בין שאריות עור מת לבין פטריגיום רפואי, שהוא הידבקות חריגה של רקמת עור חיה שאסור להסיר במהלך המניקור.</dd>
+    </dl>
+    <div class="must"><span class="t">חובה לדעת</span>פגיעה במטריקס עלולה לגרום לעיוותים זמניים או קבועים בצמיחת הציפורן. במניקור מסירים רק עור מת.</div>
+  </div>
+</section>
+
+<section class="topic" id="l1-manicure">
+  <aside><div class="idx">1.2</div><h3>מה זה מניקור?</h3></aside>
+  <div class="body">
+    <p>המילה מניקור מגיעה מלטינית: <b>Manus</b> (יד) ו-<b>Cura</b> (טיפול).</p>
+    <p><b>מניקור מקצועי</b> הוא טיפול אסתטי והיגייני בציפורניים ובעור שסביבן. המטרה: ציפורן נקייה, בריאה ומעוצבת, שמהווה בסיס מושלם למריחה של לק ג׳ל או לק רגיל ומחזיקה לאורך זמן.</p>
+    <div class="scroll-x"><table class="t">
+      <thead><tr><th>שלב</th><th>מה עושים</th></tr></thead>
+      <tbody>
+        <tr><td><b>אבחון</b></td><td>בודקות את מצב הציפורן והעור, ומוודאות שאין סיבה שלא לטפל.</td></tr>
+        <tr><td><b>עיצוב</b></td><td>קיצור ושיוף צורה לפי מבנה הציפורן, אורכה ובקשת הלקוחה.</td></tr>
+        <tr><td><b>טיפול בעור</b></td><td>הסרה יסודית של קוטיקולה ושאריות עור מת (פטריגיום), בלי לפגוע בעור החי.</td></tr>
+        <tr><td><b>הכנת הציפורן</b></td><td>ניקוי, ניטרול והכנה של לוחית הציפורן לפני המריחה.</td></tr>
+        <tr><td><b>מריחה</b></td><td>לק ג׳ל או לק רגיל, צמוד לקוטיקולה.</td></tr>
+      </tbody>
+    </table></div>
+    <h3 style="margin-top:18px">סוגי מניקור</h3>
+    <dl class="defs">
+      <dt>מניקור קלאסי (רטוב)</dt><dd>השריית האצבעות במים וחיתוך העור במספריים או בצבתית. פחות מתאים לפני לק ג׳ל, כי הלחות שנספגת בציפורן פוגעת בהיצמדות.</dd>
+      <dt>מניקור מכשירי (יבש)</dt><dd>ללא מים, בעבודה עם מכונה וראשים ייעודיים. מדויק ונקי, ומאפשר מריחה צמודה במיוחד לקוטיקולה.</dd>
+      <dt>מניקור משולב</dt><dd>שילוב של מכונה ומספריים, הטכניקה שנלמד בקורס.</dd>
+    </dl>
+    <h3 style="margin-top:18px">עקרונות העבודה</h3>
+    <ul>
+      <li>מסירים <b>רק עור מת</b>. מניקור יסודי מאפשר מריחה צמודה לקוטיקולה ומאט את צמיחת העור.</li>
+      <li>עובדות במהירות מבוקרת, בלחץ קל ובתנועות ריחוף, בלי ליצור שקעים או חריצים בציפורן הטבעית.</li>
+      <li>בוחרות ראש שמתאים לשלב ולאזור העבודה.</li>
+      <li>כל הכלים נקיים וסטריליים לפני כל לקוחה.</li>
+    </ul>
+    <div class="ph-row c3">
+      <figure class="ph"><img src="img/pro/efile.jpg" alt="מניקור מכשירי"><figcaption>מניקור מכשירי</figcaption></figure>
+      <figure class="ph"><img src="img/pro/scissors.jpg" alt="מספריים לקוטיקולה"><figcaption>מספריים לקוטיקולה</figcaption></figure>
+      <figure class="ph"><img src="img/pro/cut.jpg" alt="גזירת קוטיקולה מקרוב"><figcaption>גזירה מדויקת של עור מת בלבד</figcaption></figure>
+    </div>
+    <div class="figs photo c3">
+      <figure><img src="img/orig/mani-push.jpg" alt="ציפורן אחרי הרמת העור"><figcaption>אחרי הרמת העור באמצעות דוחף עור</figcaption></figure>
+      <figure><img src="img/orig/mani-before.jpg" alt="ציפורן לפני גזירה"><figcaption>לפני גזירה</figcaption></figure>
+      <figure><img src="img/orig/mani-after.jpg" alt="ציפורניים אחרי גזירה"><figcaption>אחרי גזירה</figcaption></figure>
+    </div>
+    <h3 style="margin-top:20px">מניקור מכשירי משולב</h3>
+    <p>מניקור משולב מתבצע עם ראש מניקור וכלי חותך. בקורס שלנו נעבוד עם מספריים.</p>
+    <ol>
+      <li><b>הרמת העור:</b> עם ראש להבה מרימות את העור, נכנסות מתחת לקוטיקולה ומנתקות אותה בזהירות מלוחית הציפורן.</li>
+      <li><b>החלקה:</b> עם אותו ראש מחליקות ומשייפות עור יבש באזורים עיקשים. את העור הזה משייפים, לא גוזרים.</li>
+      <li><b>גזירה:</b> במספריים חותכות בדיוק ובזהירות את הקוטיקולה בלבד.</li>
+      <li><b>גימור:</b> לפי הצורך, ראשים נוספים להחלקת סדקים ועור עיקש במיוחד.</li>
+    </ol>
+    <p>מניקור מכשירי נעשה לשני הכיוונים, ימין ושמאל. לפני כל צד בודקות שכיוון הסיבוב של המכונה מתאים לצד שעליו עובדים:</p>
+    <div class="scroll-x"><table class="t">
+      <thead><tr><th>הראש מסתובב</th><th>כיוון העבודה</th></tr></thead>
+      <tbody><tr><td>ימינה (עם כיוון השעון)</td><td class="v">מימין לשמאל</td></tr><tr><td>שמאלה (נגד כיוון השעון)</td><td class="v">משמאל לימין</td></tr></tbody>
+    </table></div>
+    <div class="figs">
+      <figure><img src="img/orig/bit-flame.jpg" alt="ראש להבה"><figcaption>ראש להבה 2.3 מ״מ</figcaption></figure>
+      <figure><img src="img/orig/bit-angle.jpg" alt="זווית עבודה נכונה ולא נכונה עם ראש להבה"><figcaption>זווית נכונה ✓ ולא נכונה ✗</figcaption></figure>
+      <figure><img src="img/orig/lunula-injured.jpg" alt="סהרון פצוע"><figcaption>סהרון פצוע כתוצאה ממניקור לקוי</figcaption></figure>
+      <figure><img src="img/orig/cuticle-diagram.jpg" alt="קוטיקולה, צלעה וסינוס"><figcaption>קוטיקולה · צלעה · סינוס</figcaption></figure>
+    </div>
+    <div class="tip"><span class="t">טיפ של סתיו</span>לפני מניקור מכשירי דוחפים את העור ויוצרים "כיס" עם דוחף עור טבעת. אחרי זה העבודה עם ראש הלהבה פשוטה וקלה.</div>
+    <div class="must red"><span class="t">לקוחה עם סוכרת</span>לא עושים מניקור מכשירי וחיתוך עור, אלא באישור רופא. אצל חולי סוכרת פצע קטן עלול לא להגליד.</div>
+    <div class="watch"><span class="label">צפי בהדגמה</span><hr></div>
+    <div class="videos">
+      <a class="video" data-v="tools"><span class="soon">בקרוב</span><span class="play"></span><b>הכרת כלי העבודה</b><small>2 דק׳</small></a>
+      <a class="video" data-v="push"><span class="soon">בקרוב</span><span class="play"></span><b>דחיפת עור עם דוחף טבעת</b><small>2 דק׳</small></a>
+      <a class="video" data-v="efile"><span class="soon">בקרוב</span><span class="play"></span><b>מניקור מכשירי משולב</b><small>4 דק׳</small></a>
+      <a class="video" data-v="cut"><span class="soon">בקרוב</span><span class="play"></span><b>גזירת קוטיקולה במספריים</b><small>2 דק׳</small></a>
+    </div>
+  </div>
+</section>
+
+<section class="topic" id="l1-shape">
+  <aside><div class="idx">1.3</div><h3>שיוף צורה</h3></aside>
+  <div class="body">
+    <p>קודם בוחנים את מבנה הציפורן והאורך שהלקוחה רוצה, ובוחרים צורה שמתאימה גם לאורך וגם לפעילות היומיומית שלה. הצורה צריכה להיות סימטרית בכל הציפורניים, והאורך שווה.</p>
+    <div class="must"><span class="t">הכלל הכי חשוב</span>לא נכנסים בשיוף לנקודות הצמיחה, בצידי הציפורן.</div>
+    <figure class="wide-fig"><img src="img/orig/shapes-chart.jpg" alt="7 צורות ציפורניים ונקודות הצמיחה"><figcaption>7 הצורות ונקודות הצמיחה</figcaption></figure>
+    <div class="alarm"><b>צר וקצר = לא הולך!</b><span>צורות צרות לא עובדות על ציפורן קצרה. שקד מתאים רק לציפורן טבעית ארוכה. <b style="font-size:inherit;color:inherit;white-space:normal">בלרינה ושפיץ/סטילטו מתאימות אך ורק לציפורניים בנויות</b>, ארוכות מספיק ורחבות.</span></div>
+    <div class="ph-row c2 wide"><img src="img/pro/file.jpg" alt="שיוף צורה בפצירה"><img src="img/pro/shape.jpg" alt="שיוף צורה מקרוב"></div>
+    <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:6px"><span class="muted" style="font-size:15px">אורך הציפורניים של הלקוחה:</span>
+      <div class="seg" id="lenSeg"><button aria-pressed="true" data-l="all">הכל</button><button aria-pressed="false" data-l="0">קצרות</button><button aria-pressed="false" data-l="1">בינוניות</button><button aria-pressed="false" data-l="2">ארוכות</button></div></div>
+    <div class="scroll-x"><table class="t" id="shapeTable">
+      <thead><tr><th>צורה</th><th>איך היא נראית</th><th>קצרות</th><th>בינוניות</th><th>ארוכות</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+    <div class="watch"><span class="label">איך משייפים כל צורה</span><hr></div>
+    <div class="videos rail" id="shapeVideos"></div>
+
+    <h3 style="margin-top:28px">גריט: כמה הפצירה גסה?</h3>
+    <p>המספר על הפצירה הוא הגריט. ככל שהמספר גבוה יותר, הפצירה עדינה יותר. פצירה חדשה חדה יותר, ולכן עובדים איתה בעדינות.</p>
+    <div class="scroll-x"><table class="t">
+      <thead><tr><th>גריט</th><th>גסות</th><th>למה משמש</th></tr></thead>
+      <tbody>
+        <tr><td class="v">80-100</td><td>גס</td><td>לחומרים מלאכותיים בלבד. לא נוגעים איתו בציפורן טבעית.</td></tr>
+        <tr><td class="v">150</td><td>בינוני</td><td>שיוף ג׳ל ועבודה כללית.</td></tr>
+        <tr class="hit"><td class="v">180</td><td>עדין</td><td><b>הכי מתאים לציפורן טבעית.</b></td></tr>
+        <tr><td class="v">240 ומעלה</td><td>עדין מאוד</td><td>החלקה וגימור.</td></tr>
+      </tbody>
+    </table></div>
+    <h3 style="margin-top:20px">מדרגת שיוף</h3>
+    <figure class="wide-fig" style="max-width:520px"><img src="img/orig/grit-file.jpg" alt="מדרגת שיוף בציפורן"><figcaption>מדרגת שיוף</figcaption></figure>
+    <figure class="wide-fig"><img src="img/orig/grade-examples.jpg" alt="דוגמאות למדרגת שיוף"><figcaption>דוגמאות נוספות למדרגת שיוף: מדרגה כתוצאה משכבת שיוף לא נכונה, וציפורן לפני ואחרי תיקון</figcaption></figure>
+  </div>
+</section>
+
+<section class="topic" id="l1-apply">
+  <aside><div class="idx">1.4</div><h3>מריחה צמודה לקוטיקולה</h3></aside>
+  <div class="body">
+    <p>המטרה: שייראה כאילו הצבע יוצא ממש מתוך העור. מריחה צמודה קלה כשהמניקור היה יסודי מספיק.</p>
+    <ol>
+      <li><b>שכבה ראשונה דקה</b>, אטומה ואחידה ככל האפשר.</li>
+      <li><b>פינות וקוטיקולה עם מכחול 0</b>: ממלאות חוסרים, סימטרי ויפה.</li>
+      <li><b>שכבה שנייה</b>, קצת יותר עבה: צבע אטום ואחיד, בלי סימני מברשת וגבעות.</li>
+      <li>עובדות על <b>כל אצבע בנפרד</b>, כדי למנוע זליגות.</li>
+    </ol>
+    <div class="must"><span class="t">חובה לדעת</span>זליגה של ג׳ל על העור היא הגורם מספר 1 לאלרגיה לג׳ל. כל זליגה מנקים לפני הייבוש. הרחבה בשיעור 4.</div>
+    <div class="ph-row c2"><img src="img/pro/brush.jpg" alt="מריחה במכחול"><img src="img/pro/apply.jpg" alt="מריחה צמודה לקוטיקולה"></div>
+    <div class="videos"><a class="video" data-v="apply"><span class="soon">בקרוב</span><span class="play"></span><b>מריחה צמודה לקוטיקולה</b><small>3 דק׳</small></a></div>
+  </div>
+</section>
+
+<section class="topic" id="l1-remove">
+  <aside><div class="idx">1.5</div><h3>הסרה נכונה של ג׳ל</h3></aside>
+  <div class="body">
+    <p>הסרה עדינה ומבוקרת עם <b>ראש קרבייד</b> שמיועד להסרת ג׳ל מציפורן טבעית. את שכבת הצבע מסירים מלמעלה למטה, ואת הבייס מדקקים לרוחב, מימין לשמאל (שמאליות: משמאל לימין). כל זה רק כשהציפורן בריאה וחזקה.</p>
+    <ul>
+      <li>חריצים עמוקים ורחבים = ראש גס. חריצים שטוחים וצרים = ראש עדין.</li>
+      <li>הצבע של הטבעת על מוט הראש מסמן בדרך כלל את הגסות.</li>
+      <li>בוחרים ראש בגסות בינונית, כדי לא להזיק לציפורן.</li>
+    </ul>
+    <div class="figs c2" style="max-width:640px"><figure><img src="img/orig/carbide-set.jpg" alt="ראשי קרבייד בגסויות שונות" style="aspect-ratio:1;padding:14px"><figcaption>ראשי קרבייד בגסויות שונות. הצבע על המוט מסמן את הגסות</figcaption></figure><figure><img src="img/orig/carbide-single.jpg" alt="ראש קרבייד להסרת ג׳ל" style="aspect-ratio:1;padding:14px"><figcaption>ראש קרבייד להסרת ג׳ל, בגסות בינונית</figcaption></figure></div>
+    <div class="videos"><a class="video" data-v="remove"><span class="soon">בקרוב</span><span class="play"></span><b>הסרת ג׳ל בראש קרבייד</b><small>3 דק׳</small></a></div>
+  </div>
+</section>
+
+<section class="topic" id="l1-tops">
+  <aside><div class="idx">1.6</div><h3>סוגי טופים</h3></aside>
+  <div class="body">
+    <div class="scroll-x"><table class="t">
+      <thead><tr><th>טופ</th><th>תכונות</th><th>מתי לבחור</th></tr></thead>
+      <tbody>
+        <tr><td><b>ללא ניטרול</b></td><td>קשיח כמו זכוכית, מבריק מאוד, לא מתלכלך ולא סופג צבע. פחות גמיש.</td><td>ציפורן חזקה או מחוזקת. מומלץ בחום לצבעים בהירים.</td></tr>
+        <tr><td><b>קלאסי עם ניטרול</b></td><td>גמיש מאוד ולא נסדק. נשארת שכבה דביקה, נשרט בקלות ומתלכלך.</td><td>כל ציפורן, גם החלשה ביותר. פחות לצבעים בהירים.</td></tr>
+        <tr><td><b>מאט</b></td><td>הופך כל צבע למראה מאט. מחוספס יותר ומתלכלך יותר.</td><td>כשהלקוחה רוצה מראה מאט.</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="topic" id="l1-kit">
+  <aside><div class="idx">1.7</div><h3>איפה קונים</h3></aside>
+  <div class="body">
+    <p>אני ממליצה לקנות מוצרים מ<b>גלאמור</b>. עם הקוד שלי מקבלות הנחה:</p>
+    <div class="coupon"><div><span class="label">קוד קופון</span><p style="margin-top:4px">מזינים בקופה באתר של גלאמור</p></div><div style="display:flex;align-items:center;gap:12px"><b id="cpn" style="direction:rtl;letter-spacing:.06em">סתיו15</b><button class="btn copy" data-t="cpn">העתקה</button><a class="btn" id="glamLink" target="_blank" rel="noopener" hidden>לאתר גלאמור</a></div></div>
+  </div>
+</section>
+
+<section class="topic" id="l1-practice">
+  <aside><div class="idx">סוף שיעור 1</div><h3>בדקי את עצמך</h3></aside>
+  <div class="body"><div class="practice" data-l="1"></div></div>
+</section>
+</div>
+
+<!-- ============ LESSON 2 ============ -->
+<section class="opener" id="lesson-2">
+  <div class="wrap">
+    <div class="top"><div><span class="label">שיעור שני</span><h2>חיטוי ועיקור כלים<br>וסביבת עבודה</h2></div><div class="num">02</div></div>
+    <div class="learn"><span>ניקוי</span><span>חיטוי</span><span>עיקור</span><span>סדר פעולות</span><span>מה החוק דורש</span></div>
+    <figure><img src="img/pro/l2.jpg" alt="עמדות עבודה נקיות ומסודרות"><figcaption>"אנחנו לומדות יותר מכישלונות מאשר מניצחונות. אל תתני לכישלונות לעצור אותך."</figcaption></figure>
+  </div>
+</section>
+
+<div class="wrap">
+<section class="topic">
+  <aside><div class="idx">2.1</div><h3>שלוש מילים, שלוש רמות</h3></aside>
+  <div class="body">
+    <div class="scroll-x"><table class="t">
+      <thead><tr><th>שלב</th><th>מה זה עושה</th><th>איך</th></tr></thead>
+      <tbody>
+        <tr><td><b>ניקוי</b></td><td>מוריד לכלוך, אבק, שאריות חומר ודם. תמיד בא לפני הכל.</td><td>מים וסבון, מברשת ואולטרסוניק.</td></tr>
+        <tr><td><b>חיטוי</b></td><td>משמיד את רוב החיידקים והנגיפים, אבל לא את כל הנבגים.</td><td>השריה בחומר חיטוי, לפי הזמן שבעלון היצרן.</td></tr>
+        <tr><td><b>עיקור</b></td><td>משמיד הכל, כולל נבגים. חובה לכל כלי שחותך או נוגע בדם.</td><td>אוטוקלאב, תנור חום יבש, או טבילה כימית ארוכה (ראו 2.3).</td></tr>
+      </tbody>
+    </table></div>
+    <figure class="ph"><img src="img/pro/hygiene.jpg" alt="עבודה עם כפפות בעמדה נקייה" style="aspect-ratio:16/9"></figure>
+    <div class="must"><span class="t">חובה לדעת</span>כל כלי חותך, וכל כלי שנגע בדם, פטרת או זיהום, חייב לעבור עיקור. בלי יוצא מן הכלל.</div>
+    <ul>
+      <li>ציוד חד פעמי (פצירות, סדינים, מגבות) משמש לקוחה אחת בלבד.</li>
+      <li>מחזיקים לפחות <b>שני סטים</b> של כלים: אחד בעבודה, ואחד סטרילי ללקוחה הבאה.</li>
+      <li>גם כלים חדשים מהיצרן עוברים חיטוי ועיקור לפני שימוש ראשון.</li>
+      <li>אחרי חומר החיטוי: שטיפה במים נקיים וייבוש מלא, כדי שהכלים לא יחלידו.</li>
+      <li>משתמשים רק בחומרים מאושרים, לפי הוראות היצרן, ולא אחרי שפג תוקף התמיסה.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="topic">
+  <aside><div class="idx">2.2</div><h3>סדר הפעולות</h3></aside>
+  <div class="body">
+    <h3>סדר עיקור חם</h3>
+    <ol>
+      <li>מנקות את הכלים ומכניסות לחיטוי באולטרסוניק, כשהכלי החותך <b>פתוח</b>.</li>
+      <li>שוטפות היטב במים נקיים, כדי להוריד את שאריות החומר.</li>
+      <li>מייבשות לגמרי על מגבת נקייה או נייר סופג.</li>
+      <li>מכניסות לשקית עיקור וסוגרות.</li>
+      <li>מעקרות באוטוקלאב או בתנור. צבע המחוון על השקית משתנה כשהעיקור הושלם.</li>
+      <li>פותחות את השקית רק מול הלקוחה.</li>
+    </ol>
+    <h3 style="margin-top:14px">סדר עיקור קר (אבקה)</h3>
+    <ol>
+      <li>מערבבות 20 גרם אבקה (3 כפיות) עם ליטר מים.</li>
+      <li>ממתינות 15 דקות.</li>
+      <li>משרות את הכלים בתמיסה 10 דקות.</li>
+      <li>שוטפות היטב במים נקיים ומייבשות עם מטלית נקייה.</li>
+    </ol>
+    <p class="muted" style="font-size:15px">התמיסה תקפה ל-24 שעות. מחליפים אותה כל יום.</p>
+    <div class="must red"><span class="t">אין להשתמש</span>סטריליזטור קוורץ (עם כדוריות) אינו מעקר כלים. הוא לא מגיע לטמפרטורה הנדרשת, ואין צורך להשתמש בו.</div>
+    <figure class="wide-fig" style="max-width:640px"><img src="img/orig/tools-grid.jpg" alt="כלי חיטוי ועיקור"><figcaption>כלי חיטוי ועיקור: אולטרסוניק, חומר חיטוי, אוטוקלאב, תנור עיקור, שקיות, אבקת עיקור קר. סטריליזטור קוורץ: אין להשתמש</figcaption></figure>
+    <div class="videos"><a class="video" data-v="steril"><span class="soon">בקרוב</span><span class="play"></span><b>סדר עיקור מההתחלה עד הסוף</b><small>3 דק׳</small></a><a class="video" data-v="station"><span class="soon">בקרוב</span><span class="play"></span><b>הכנת העמדה לפני לקוחה</b><small>2 דק׳</small></a></div>
+  </div>
+</section>
+
+<section class="topic">
+  <aside><div class="idx">2.3</div><h3>מה החוק דורש</h3></aside>
+  <div class="body">
+    <p>הנתונים כאן מתוך תקנות משרד הבריאות לתנאי תברואה בעסקים לטיפול בגוף (1992), שעדיין חלות. עסק מניקור ופדיקור צריך גם לעמוד ב"מפרט האחיד" של משרד הבריאות (פריט 1.4א׳, עודכן ב-2026) כדי לקבל רישיון עסק.</p>
+    <div class="scroll-x"><table class="t">
+      <thead><tr><th>סוג הכלי</th><th>מה חובה</th><th>תנאים</th></tr></thead>
+      <tbody>
+        <tr><td>כל כלי, לפני חיטוי או עיקור</td><td>ניקוי יסודי</td><td>שטיפה במים זורמים, ניקוי בסבון, צחצוח במברשת, שטיפה חוזרת וייבוש</td></tr>
+        <tr><td>כלים שלא חותכים עור</td><td>חיטוי אחרי כל לקוחה</td><td class="v">השריה בחומר חיטוי חצי שעה</td></tr>
+        <tr><td rowspan="3">כלים שחותכים או פולשים לעור</td><td>עיקור: אוטוקלאב</td><td class="v">121°C, 15 דקות לפחות</td></tr>
+        <tr><td>עיקור: חום יבש בתנור</td><td class="v">170°C, שעה לפחות</td></tr>
+        <tr><td>עיקור: טבילה כימית</td><td class="v">גלוטראלדהיד 2%, שעתיים לפחות</td></tr>
+      </tbody>
+    </table></div>
+    <details class="acc"><summary>כללי ההיגיינה שחייבים להיות תלויים בעסק</summary><div class="in">
+      <p>לפחות שתי ערכות כלים, כשאחת בחיטוי.</p><p>טיפול רק בכלים שעברו חיטוי.</p><p>במקרה של דימום: כפפות חד פעמיות, ועוצרים את הדם עם נייר חד פעמי.</p><p>מגבות וסדינים: כביסה ב-60°C לפחות, או חד פעמיים.</p><p>רחיצת ידיים במים וסבון לפני כל טיפול.</p><p>הופעה נקייה ובגדים שמיועדים לעבודה בלבד.</p><p>משטחי העבודה נקיים תמיד.</p></div></details>
+    <p class="muted" style="font-size:14px">לפני פתיחת עסק כדאי לבדוק מול הרשות המקומית את הדרישות המעודכנות לרישיון עסק.</p>
+  </div>
+</section>
+
+<section class="topic">
+  <aside><div class="idx">סוף שיעור 2</div><h3>בדקי את עצמך</h3></aside>
+  <div class="body"><div class="practice" data-l="2"></div></div>
+</section>
+</div>
+
+<!-- ============ LESSON 3 ============ -->
+<section class="opener" id="lesson-3">
+  <div class="wrap">
+    <div class="top"><div><span class="label">שיעור שלישי</span><h2>מבנה אנטומי<br>והשלמת ציפורן שבורה</h2></div><div class="num">03</div></div>
+    <div class="learn"><span>תיקון מבנה</span><span>חוקיות קבועה</span><span>בליק ואפקס</span><span>השלמה בטיפס</span><span>צילום</span></div>
+    <figure><img src="img/pro/l3.jpg" alt="עבודה מדויקת על ציפורן"><figcaption>"אני מאמינה בך."<small>סתיו</small></figcaption></figure>
+  </div>
+</section>
+
+<div class="wrap">
+<section class="topic">
+  <aside><div class="idx">3.1</div><h3>תיקון מבנה אנטומי</h3></aside>
+  <div class="body">
+    <p>תיקון מבנה הוא טכניקה שמיישרת ומתקנת את לוחית הציפורן. היא נותנת לציפורן מבנה נכון, אחיד וחלק, ושכבת בסיס עם נפח עדין וטבעי ששומרת עליה. לכל לקוחה מתאימים תיקון לפי המבנה, האורך והצורה של הציפורן שלה.</p>
+    <div class="tip"><span class="t">טיפ של סתיו</span>אחרי הסרת ג׳ל ישן נשאר לפעמים בייס שיוצר גבעות. מחליקים אותו כמעט עד גובה הציפורן ומסירים כ-95% מהחומר הישן. ציפורן קצרה צריכה מעט בייס, וציפורן ארוכה צריכה יותר.</div>
+    <figure class="ph"><img src="img/pro/structure.jpg" alt="בדיקת מבנה הציפורן" style="aspect-ratio:16/9"></figure>
+    <div class="stepper" id="buildStep" data-steps='[["שכבת דחיסה","מורחים שכבת בייס דקה על הציפורן, ועדיין לא מייבשים."],["כדור בייס","מוסיפים כדור בייס ומעצבים אותו לרוחב הקוטיקולה, במשיכות עד הקצה החופשי."],["הופכים את היד","הופכים את יד הלקוחה, כדי שכוח הכבידה יעצב את הבייס. מסדרים עם מכחול 0."],["בודקים בליק","מחזירים את היד ובודקים שההשתקפות סימטרית, בלי גבעות, זליגות או עובי מיותר."],["ייבוש","מייבשים כל אצבע בנפרד. לציפורניים ארוכות מומלץ בילדר ג׳ל לחיזוק."]]'></div>
+    <figure class="ph" style="max-width:360px"><img src="img/repair.jpg" alt="ציפורן פגועה לפני ואחרי תיקון" style="aspect-ratio:9/16"><figcaption>ציפורן שנפגעה ממכה: לפני, אחרי ניקוי וחיטוי, ואחרי בנייה מלאה.</figcaption></figure>
+    <div class="must red"><span class="t">לא מטפלות</span>בציפורן מתרוממת עם שטף דם, מוגלה או דימום. מפנות לרופא.</div>
+    <div class="videos"><a class="video" data-v="structure"><span class="soon">בקרוב</span><span class="play"></span><b>תיקון מבנה אנטומי</b><small>4 דק׳</small></a><a class="video" data-v="apex"><span class="soon">בקרוב</span><span class="play"></span><b>איך מוצאים את האפקס</b><small>1 דק׳</small></a></div>
+  </div>
+</section>
+
+<section class="topic">
+  <aside><div class="idx">3.2</div><h3>חוקיות קבועה</h3></aside>
+  <div class="body">
+    <p><b>הקוטיקולה והקצה החופשי תמיד דקים. מה שמשתנה הוא רק האפקס.</b></p>
+    <div class="structs">
+      <figure><svg viewBox="0 0 160 80"><rect class="st-skin" x="4" y="44" width="150" height="30" rx="14"/><path class="st-nail" d="M20 44 Q85 40 156 44"/><path class="st-fix" d="M20 41 Q80 28 156 41"/><circle class="st-apex" cx="80" cy="33" r="3.5"/></svg><figcaption>שטוח<small>נפח עדין וטבעי</small></figcaption></figure>
+      <figure><svg viewBox="0 0 160 80"><rect class="st-skin" x="4" y="44" width="150" height="30" rx="14"/><path class="st-nail" d="M20 44 Q45 40 62 46 Q76 51 90 44 Q120 38 156 44"/><path class="st-fix" d="M20 41 Q80 28 156 41"/><circle class="st-apex" cx="80" cy="33" r="3.5"/></svg><figcaption>פגום<small>ממלאות את השקע</small></figcaption></figure>
+      <figure><svg viewBox="0 0 160 80"><rect class="st-skin" x="4" y="44" width="150" height="30" rx="14"/><path class="st-nail" d="M20 44 Q90 50 156 30"/><path class="st-fix" d="M20 41 Q95 28 156 30"/><circle class="st-apex" cx="104" cy="32" r="3.5"/></svg><figcaption>קעור<small>האפקס זז לקצה</small></figcaption></figure>
+      <figure><svg viewBox="0 0 160 80"><rect class="st-skin" x="4" y="44" width="150" height="30" rx="14"/><path class="st-nail" d="M20 44 Q90 30 156 60"/><path class="st-fix" d="M20 41 Q85 26 156 44"/><circle class="st-apex" cx="76" cy="33" r="3.5"/></svg><figcaption>נשרי<small>מגביהים את הקצה</small></figcaption></figure>
+    </div>
+    <p class="muted" style="font-size:14px">קו שחור: הציפורן לפני. קו ירוק מקווקו: אחרי תיקון המבנה. הנקודה: האפקס.</p>
+    <div class="scroll-x"><table class="t">
+      <thead><tr><th>מבנה</th><th>מאיפה זה מגיע</th><th>מה עושים</th></tr></thead>
+      <tbody>
+        <tr><td><b>שטוח</b></td><td>מבנה טבעי</td><td>יוצרים נפח עדין וטבעי. החוקיות לא משתנה.</td></tr>
+        <tr><td><b>פגום</b></td><td>מכה, שיוף יתר, טראומה, כסיסה</td><td>כל עוד אין שטף דם, התרוממות, זיהום או דלקת: הכנה נכונה, מילוי השקע, ואז תיקון מבנה. עדיף חומר לא חומצי.</td></tr>
+        <tr><td><b>קעור</b></td><td>מולד, או מעבודה לקויה</td><td>האפקס זז לכיוון הקצה החופשי. מבטלים את ההתרוממות של הקצה.</td></tr>
+        <tr><td><b>נשרי</b></td><td>ציפורן ארוכה מאוד, שיוף יתר בנקודות הצמיחה, או שאריות בייס</td><td>מגביהים את הקצה החופשי בבנייה, למשל בפוליג׳ל. הכנה מדויקת והסרה של 95% מהבסיס הישן.</td></tr>
+      </tbody>
+    </table></div>
+    <dl class="defs">
+      <dt>בליק</dt><dd>השתקפות האור על הציפורן המבריקה. בליק עגול או אליפסה סימטרית = תיקון המבנה נכון.</dd>
+      <dt>אפקס</dt><dd>הנקודה הגבוהה ביותר בציפורן. לוחצים בעדינות על הקצה החופשי, והאפקס נראה כקו לבן עדין.</dd>
+    </dl>
+    <div class="figs c2" style="max-width:640px"><figure><img src="img/orig/blik.jpg" alt="בליק על ציפורן"><figcaption>בליק: השתקפות סימטרית = מבנה נכון</figcaption></figure><figure><img src="img/orig/apex.jpg" alt="אפקס" style="object-fit:contain"><figcaption>אפקס: הנקודה הגבוהה בציפורן</figcaption></figure></div>
+  </div>
+</section>
+
+<section class="topic">
+  <aside><div class="idx">3.3</div><h3>השלמת ציפורן בטיפס ג׳ל</h3></aside>
+  <div class="body">
+    <div class="intro2" style="gap:28px;align-items:start">
+      <ol>
+        <li>מדביקות את הטיפס בדיוק, לא קרוב מדי לקוטיקולה.</li>
+        <li>משייפות את הגובה בראש קרבייד ומטשטשות את המעבר.</li>
+        <li>פותחות סיבים ומשייפות צורה.</li>
+        <li>מניקור ותיקון מבנה כרגיל, כמו בציפורן טבעית.</li>
+        <li>מייבשות בפנס לד קטן, ואז ייבוש נוסף במנורה.</li>
+      </ol>
+      <figure class="wide-fig"><img src="img/orig/tips.jpg" alt="השלמת ציפורן בטיפס ג׳ל"><figcaption>השלמת ציפורן בטיפס ג׳ל</figcaption></figure>
+    </div>
+    <div class="videos"><a class="video" data-v="tipfix"><span class="soon">בקרוב</span><span class="play"></span><b>השלמת ציפורן שבורה בטיפס</b><small>3 דק׳</small></a></div>
+  </div>
+</section>
+
+<section class="topic">
+  <aside><div class="idx">3.4</div><h3>צילום העבודה</h3></aside>
+  <div class="body">
+    <ul>
+      <li>מנורה עם השתקפות עגולה ואור לבן, כדי לקבל בליק נקי.</li>
+      <li>לא מצלמים עם שמן. שולחים את הלקוחה לשטוף ידיים, ואז מצלמים.</li>
+      <li>מנקים סיבים ואבק לפני הצילום.</li>
+      <li>רקע נקי, ומשטח או אביזר שמתאימים לצבע.</li>
+      <li>מצלמים מקרוב ובחדות. עדשת מאקרו נותנת תוצאה מקצועית.</li>
+      <li>מחליפות מקום ורקע מדי פעם, למשל צילום בחוץ.</li>
+    </ul>
+    <div class="ph-row c6">
+      <img src="img/work1.jpg" alt="עבודה של סתיו"><img src="img/work2.jpg" alt="עבודה של סתיו"><img src="img/work3.jpg" alt="עבודה של סתיו"><img src="img/work4.jpg" alt="עבודה של סתיו"><img src="img/work5.jpg" alt="עבודה של סתיו"><img src="img/work6.jpg" alt="עבודה של סתיו">
+    </div>
+    <div class="videos"><a class="video" data-v="photo"><span class="soon">בקרוב</span><span class="play"></span><b>צילום עבודה לאינסטגרם</b><small>2 דק׳</small></a></div>
+  </div>
+</section>
+
+<section class="topic">
+  <aside><div class="idx">סוף שיעור 3</div><h3>בדקי את עצמך</h3></aside>
+  <div class="body"><div class="practice" data-l="3"></div></div>
+</section>
+</div>
+
+<!-- ============ LESSON 4 ============ -->
+<section class="opener" id="lesson-4">
+  <div class="wrap">
+    <div class="top"><div><span class="label">שיעור רביעי</span><h2>תופעות, בטיחות<br>ואלרגיות</h2></div><div class="num">04</div></div>
+    <div class="learn"><span>היפוניקיום</span><span>התרוממות ציפורן</span><span>שריפה במנורה</span><span>אלרגיה ו-HEMA</span><span>TPO</span><span>מתי לא מטפלים</span><span>שלבי עבודה</span></div>
+    <figure><img src="img/pro/l4.jpg" alt="תלמידה עובדת עם כפפות" style="object-position:50% 35%"></figure>
+  </div>
+</section>
+
+<div class="wrap">
+<section class="topic">
+  <aside><div class="idx">4.1</div><h3>אלרגיה לג׳ל, HEMA ו-TPO</h3></aside>
+  <div class="body">
+    <p>אלרגיה לג׳ל היא אחד הסיכונים המרכזיים במקצוע, גם למניקוריסטית וגם ללקוחה. ברוב המקרים היא נגרמת ממגע של <b>ג׳ל שלא התייבש</b> עם העור. ברגע שמתפתחת אלרגיה, היא נשארת לכל החיים.</p>
+    <details class="acc" open><summary>מה זה HEMA?</summary><div class="in">
+      <p>HEMA הוא אחד החומרים (מונומרים) בג׳ל שעוזרים לו להיצמד לציפורן. בצורה הנוזלית, לפני ייבוש, הוא חודר לעור וגורם לאלרגיה. אחרי ייבוש מלא הוא כבר לא מסוכן.</p>
+      <p>מי שפיתחה אלרגיה ל-HEMA עלולה להגיב גם לחומרים דומים ברפואה: סתימות שיניים, דבקים רפואיים ותותבות. לכן חשוב שתספר על כך לרופא ולרופא השיניים.</p>
+      <p>מוצרים שכתוב עליהם "HEMA free" מפחיתים את הסיכון, אבל לא מבטלים אותו. גם הם מכילים חומרים אחרים מאותה משפחה.</p></div></details>
+    <details class="acc"><summary>סיבות לפיתוח אלרגיה</summary><div class="in">
+      <p>כשהג׳ל לא התייבש עד הסוף. מפתחים אלרגיה לג׳ל רק כשהוא רטוב.</p>
+      <p>פציעות בעור, עבודה לא נקייה עם זליגות, שיופי יתר, ופורמולות עם הרבה אקריל.</p>
+      <p>99% מהבנות יפתחו אלרגיה למונומר. ככל שריכוז המונומרים גבוה יותר, כך גובר הסיכוי לפתח אליו אלרגיה. הכי נפוץ: גרד ואדמומיות. יכול להתבטא גם באוניכוליזיס ובהתנתקויות.</p></div></details>
+    <details class="acc"><summary>איך מזהים אלרגיה?</summary><div class="in">
+      <p>גרד, אדמומיות, שלפוחיות או קילוף סביב הציפורן ובקצות האצבעות. לפעמים גם בעפעפיים ובפנים, ממגע של היד.</p>
+      <p>התרוממות של הציפורן מהמיטה, או כאב מתחתיה.</p>
+      <p>מתחיל לרוב אחרי כמה חודשים של חשיפה, לא מהפעם הראשונה.</p></div></details>
+    <details class="acc"><summary>איך מונעים? 8 כללים</summary><div class="in">
+      <p>1. לא נוגעים בג׳ל רטוב, לא בעור שלך ולא בעור של הלקוחה.</p>
+      <p>2. כל זליגה מנקים לפני הייבוש.</p>
+      <p>3. מנורה שמתאימה לג׳ל (אותו מותג, או לפי המלצת היצרן), והזמן המלא לכל שכבה. ייבוש חלקי משאיר חומר פעיל.</p>
+      <p>4. שכבות דקות. שכבה עבה לא מתייבשת עד הסוף.</p>
+      <p>5. כפפות ניטריל, והחלפה מיד כשנגע בהן ג׳ל. כפפות לטקס לא חוסמות את החומרים.</p>
+      <p>6. מנגבים מכחולים ובקבוקים על נייר, לא על האצבע.</p>
+      <p>7. פסולת עם ג׳ל רטוב (ניירות, פדים) לפח סגור.</p>
+      <p>8. שואב אבק לשולחן ואוורור טוב.</p></div></details>
+    <details class="acc"><summary>מה זה TPO, ולמה מדברים עליו?</summary><div class="in">
+      <p>TPO הוא רכיב שגורם לג׳ל להתקשות מתחת למנורה. מספטמבר 2025 האיחוד האירופי אסר אותו במוצרי קוסמטיקה, כי במחקרים על בעלי חיים, במינונים גבוהים, נמצאה פגיעה בפוריות. בבריטניה האיסור צפוי ב-2026.</p>
+      <p>בישראל הוא עדיין מותר, והמומחים חלוקים לגבי גודל הסיכון ללקוחה. מי שנחשפת הכי הרבה היא המניקוריסטית, כל יום.</p>
+      <p><b>ההמלצה שלי:</b> לבחור מותגים שכתוב עליהם "TPO free", ולבדוק את רשימת הרכיבים בכל מוצר חדש.</p></div></details>
+    <div class="ph-row c2"><figure class="ph"><img src="img/pro/gel.jpg" alt="ג׳ל נוזלי על מכחול"><figcaption>ג׳ל נוזלי: בשלב הזה הוא עלול לגרום לאלרגיה</figcaption></figure><figure class="ph"><img src="img/pro/lamp.jpg" alt="יד במנורת ייבוש"><figcaption>ייבוש מלא במנורה המתאימה</figcaption></figure></div>
+    <div class="must"><span class="t">חובה לדעת</span>לקוחה עם סימנים של אלרגיה: מפסיקות לעבוד עם ג׳ל עליה, ומפנות לרופא עור. מניקוריסטית עם סימנים: פונה לרופא עור לבדיקת אלרגיה.</div>
+    <div class="videos"><a class="video" data-v="clean"><span class="soon">בקרוב</span><span class="play"></span><b>עבודה נקייה בלי זליגות</b><small>2 דק׳</small></a></div>
+  </div>
+</section>
+
+<section class="topic">
+  <aside><div class="idx">4.2</div><h3>מתי לא מטפלים</h3></aside>
+  <div class="body">
+    <p>במקרים האלה לא שמים ג׳ל ולא עושים מניקור. ממליצות ללקוחה לפנות לרופא, וממשיכות רק אחרי החלמה.</p>
+    <div class="nogo">
+      <div><b>פטרת</b><span>הג׳ל עלול להחמיר את המצב.</span></div>
+      <div><b>התרוממות ציפורן</b><span>גם התרוממות קטנה. מים ולחות מצטברים מתחת.</span></div>
+      <div><b>זיהום, דלקת, מוגלה</b><span>אדמומיות, נפיחות או כאב סביב הציפורן.</span></div>
+      <div><b>פס כהה חדש בציפורן</b><span>יכול להיות סימן לבעיה רפואית. רק רופא עור יכול לבדוק.</span></div>
+      <div><b>פצע פתוח או שטף דם</b><span>לא עובדות על עור פגוע.</span></div>
+      <div><b>סימנים של אלרגיה</b><span>גרד, אדמומיות ושלפוחיות אחרי טיפול קודם.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="topic">
+  <aside><div class="idx">4.3</div><h3>היפוניקיום</h3></aside>
+  <div class="body">
+    <p>ההיפוניקיום הוא העור הרגיש מתחת לקצה החופשי, המשך של מיטת הציפורן. יש בו עצבים וכלי דם, ובשונה מהקוטיקולה זה עור חי. כשהציפורן ארוכה, הוא לפעמים צומח איתה כדי להגן על הקצה מפני שברים.</p>
+    <figure class="wide-fig" style="max-width:360px"><img src="img/orig/hypo.jpg" alt="היפוניקיום"><figcaption>היפוניקיום שצמח עם הציפורן</figcaption></figure>
+    <div class="must"><span class="t">חובה לדעת</span>לא נוגעים, לא גוזרים ולא מנקים מתחתיו. זה גורם לרגישות ואפילו להתרוממות של הציפורן. כשהלקוחה רוצה לקצר, מקצרים כמעט עד קו העור ולא מעבר. העור נסוג רק כשמקצרים לאורך זמן.</div>
+  </div>
+</section>
+
+<section class="topic">
+  <aside><div class="idx">4.4</div><h3>התרוממות ציפורן (אוניכוליזיס)</h3></aside>
+  <div class="body">
+    <p>התנתקות של הציפורן הטבעית מהמיטה שלה. הסיבות: מכה או טראומה, נעל לוחצת, ג׳ל שנשאר זמן רב מדי, שיוף יתר, פטרת, פסוריאזיס, בעיות בבלוטת התריס, תרופות מסוימות, וגם תגובה אלרגית או כוויה כימית מחומר.</p>
+    <div class="figs c2" style="max-width:640px"><figure><img src="img/orig/onycho.jpg" alt="התרוממות ציפורן" style="object-fit:cover"><figcaption>התרוממות ציפורן מהמיטה</figcaption></figure><figure><img src="img/orig/lines.jpg" alt="פסים כהים בציפורן" style="object-fit:cover"><figcaption>פס כהה בציפורן: לא מטפלות, מפנות לרופא עור</figcaption></figure></div>
+    <p>מתחת לציפורן מתרוממת מצטברים מים ולחות, וזו סביבה שבה פטרת מתפתחת מהר. לכן לא מטפלות עם ג׳ל, גם בהתרוממות קטנה, ומפנות לרופא.</p>
+  </div>
+</section>
+
+<section class="topic">
+  <aside><div class="idx">4.5</div><h3>למה הג׳ל שורף במנורה?</h3></aside>
+  <div class="body">
+    <p>כשהג׳ל מתקשה במנורה, המולקולות שלו מתחברות ומשחררות חום. ככל שהשכבה עבה יותר, יש יותר חומר שמתחבר בבת אחת, והחום חזק יותר.</p>
+    <figure class="wide-fig" style="max-width:520px"><img src="img/orig/burn.jpg" alt="ציפורן שרופה מכוויה כימית"><figcaption>ניתן לראות שרקמת הציפורן שרופה לחלוטין</figcaption></figure>
+    <ul>
+      <li>מורחים שכבות דקות.</li>
+      <li>אם הלקוחה מרגישה שריפה: מוציאות את היד מהמנורה לכמה שניות, ומחזירות כשהתחושה עוברת.</li>
+      <li>בסיס חומצי מגביר את הסיכון לכוויה כימית. עדיף בסיס לא חומצי.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="topic">
+  <aside><div class="idx">4.6</div><h3>חשוב לדעת</h3></aside>
+  <div class="body">
+    <details class="acc"><summary>בייס נוזלי מדי</summary><div class="in"><p>מכניסות לקירור לרבע שעה.</p></div></details>
+    <details class="acc"><summary>זמן לחידוש ג׳ל</summary><div class="in"><p>כל 3 שבועות בערך.</p></div></details>
+    <details class="acc"><summary>שמנים לתחזוקה בבית</summary><div class="in"><p>שמן ציפורניים איכותי: חוחובה, שמן זית, שמן שקדים או שמן זרעי ענבים. מורחים כל יום על הקוטיקולה.</p></div></details>
+    <details class="acc"><summary>יד מזיעה</summary><div class="in"><p>טלק מונע החלקה ופציעות, ולא מפריע למניקור.</p></div></details>
+    <details class="acc"><summary>למה הג׳ל לא נצמד?</summary><div class="in"><p>ג׳ל לא אוהב לחות. מייבשות היטב את לוחית הציפורן ומנטרלות עם נייל פרשר או אלכוהול 95%-99%. אין "ציפורן שומנית": שומן מגיע רק מקרם, זיעה או מהעור.</p></div></details>
+    <details class="acc"><summary>פרנץ׳ מושלם</summary><div class="in"><p>מכחול דק לקווים, או כרית סיליקון להחתמת הקצה.</p></div></details>
+    <details class="acc"><summary>מסכה ואבק</summary><div class="in"><p>מסכה במהלך יום העבודה, ושואב אבק לשולחן, כדי לא לנשום אבק וחומרים.</p></div></details>
+    <details class="acc"><summary>תיקון פינות וסדקים</summary><div class="in"><p>פוליג׳ל.</p></div></details>
+  </div>
+</section>
+
+<section class="topic">
+  <aside><div class="idx">4.7</div><h3>מילון חומרים</h3></aside>
+  <div class="body">
+    <dl class="defs">
+      <dt>נייל פרשר</dt><dd>אלכוהול, אצטון ואתיל אצטט. מנטרל לחות ושומן טוב יותר מכל אחד מהם לבד. מתאדה מהר.</dd>
+      <dt>פריימר חומצי</dt><dd>דבק חזק במיוחד לציפורן. עלול לגרום לגירוי ולכוויה כימית. משתמשים רק כשבאמת צריך.</dd>
+      <dt>פריימר לא חומצי</dt><dd>עדין יותר. ברוב המקרים הכנה נכונה (פתיחת סיבים וניטרול) מספיקה, ואין חובה בפריימר.</dd>
+      <dt>מונומר</dt><dd>החומרים בג׳ל שהופכים אותו לקשיח ודביק. אליהם מפתחים אלרגיה, כשהם נוזליים. HEMA הוא אחד מהם.</dd>
+      <dt>פוטואיניציאטור</dt><dd>הרכיב שמגיב לאור המנורה ומקשה את הג׳ל. TPO הוא אחד מהם.</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="topic" id="l4-intake">
+  <aside><div class="idx">4.8</div><h3>שאלון היכרות ללקוחה חדשה</h3></aside>
+  <div class="body">
+    <p>לפני טיפול ראשון שולחות ללקוחה את השאלון בוואטסאפ. זה לוקח לה דקה, ושומר על שתיכן.</p>
+    <div class="form-copy"><pre id="intakeTxt">היי, איזה כיף שאת מגיעה 💅
+לפני הטיפול הראשון, אשמח שתעני על כמה שאלות קצרות:
+
+1. שם מלא וטלפון:
+2. יש לך אלרגיות ידועות? (לג׳ל, אקריל, לטקס, תרופות)
+3. יש לך סוכרת, בעיות בכלי דם או מחלה שמשפיעה על ריפוי פצעים?
+4. את נוטלת תרופות באופן קבוע? (למשל מדללי דם)
+5. את בהריון או מניקה?
+6. היו לך בעבר פטרת, התרוממות ציפורן או תגובה לטיפול ציפורניים?
+7. יש לך עכשיו פצע, דלקת או כאב באחת האצבעות?
+8. מה הציפורניים שלך עוברות ביום-יום? (עבודה עם מים, ידיים, ספורט)
+
+תודה! אם משהו ישתנה לפני הטיפול, עדכני אותי 🙏</pre>
+      <div class="bar2"><span>אפשר להעתיק ולהדביק בוואטסאפ</span><button class="btn copy" data-t="intakeTxt">העתקה</button></div></div>
+  </div>
+</section>
+
+<section class="topic" id="l4-aftercare">
+  <aside><div class="idx">4.9</div><h3>הוראות ללקוחה אחרי טיפול</h3></aside>
+  <div class="body">
+    <p>שולחות ללקוחה בסוף כל טיפול ראשון. ככה הג׳ל מחזיק יותר, והיא חוזרת אלייך.</p>
+    <div class="form-copy"><pre id="careTxt">תודה שבאת! כמה טיפים כדי שהציפורניים יישארו מושלמות 💛
+
+• שמן ציפורניים על הקוטיקולה כל ערב.
+• כפפות בניקיון ובכלים, חומרי ניקוי מחלישים את הג׳ל.
+• לא משתמשים בציפורניים ככלי: לא לפתוח פחיות, לא לגרד מדבקות.
+• לא מורידים ולא מקלפים את הג׳ל לבד, זה פוגע בציפורן הטבעית.
+• נשבר או התרומם משהו? כתבי לי ואתקן.
+• מחדשים כל 3 עד 4 שבועות.
+
+אם יש גרד, אדמומיות או כאב סביב הציפורן, ספרי לי מיד.</pre>
+      <div class="bar2"><span>אפשר להעתיק ולהדביק בוואטסאפ</span><button class="btn copy" data-t="careTxt">העתקה</button></div></div>
+  </div>
+</section>
+
+<section class="topic" id="l4-health">
+  <aside><div class="idx">4.10</div><h3>הבריאות שלך</h3></aside>
+  <div class="body">
+    <p>את עובדת עם הידיים, הגב והריאות שלך כל יום. כדאי לשמור עליהם מההתחלה.</p>
+    <ul>
+      <li><b>שואב אבק לשולחן</b> ומסכה בזמן שיוף: לא נושמים אבק ציפורניים וחומרים.</li>
+      <li><b>אוורור</b>: חלון פתוח או מטהר אוויר בחדר העבודה.</li>
+      <li><b>כפפות ניטריל</b>, ומחליפות מיד כשנגע בהן ג׳ל.</li>
+      <li><b>ישיבה נכונה</b>: כיסא בגובה שמאפשר מרפקים על השולחן, גב זקוף, ומנורה שמאירה מלמעלה כדי שלא תתכופפי.</li>
+      <li><b>הפסקות</b>: 5 דקות בין לקוחות. מותחות אצבעות, פרקי ידיים וצוואר.</li>
+      <li><b>עיניים</b>: תאורה טובה, ומדי פעם מסתכלות למרחק.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="topic">
+  <aside><div class="idx">4.11</div><h3>לסיכום: שלבי עבודה</h3></aside>
+  <div class="body">
+    <div class="stepper" id="flowStep" data-steps='[["הסרת ג׳ל ישן","אם יש. ראש קרבייד, מלמעלה למטה."],["החלקה ושיוף צורה","החלקת בייס, פתיחת סיבים ושיוף צורה תקנית."],["דחיפת עור","ניתוק העור מהציפורן בדוחף עור."],["מניקור מכשירי","יסודי, כולל שיוף עור יבש וסדקים. מרימות כמה שיותר עור."],["גזירת קוטיקולה","במספריים, רק עור מת."],["ניטרול","נייל פרשר או אלכוהול."],["בייס ותיקון מבנה","פריימר רק אם צריך."],["צבע","שתי שכבות, צמוד לקוטיקולה, כל אצבע בנפרד."],["טופ","לפי סוג הציפורן והצבע."],["שטיפה וצילום","שטיפת ידיים, ואז צילום."]]'></div>
+    <div class="videos"><a class="video" data-v="full"><span class="soon">בקרוב</span><span class="play"></span><b>כל שלבי העבודה ברצף</b><small>3 דק׳</small></a></div>
+  </div>
+</section>
+
+<section class="topic">
+  <aside><div class="idx">סוף שיעור 4</div><h3>בדקי את עצמך</h3></aside>
+  <div class="body"><div class="practice" data-l="4"></div></div>
+</section>
+</div>
+
+<!-- ============ ENRICHMENT ============ -->
+<section class="opener" id="lesson-5">
+  <div class="wrap">
+    <div class="top"><div><span class="label">העשרה</span><h2>עבורך<br>ועבור העסק שלך</h2></div><div class="num">05</div></div>
+    <div class="learn"><span>ביטחון עצמי</span><span>ניהול זמן</span><span>העסק הראשון שלך</span><span>שיווק ב-2026</span><span>הקורס הדיגיטלי</span></div>
+    <figure><img src="img/pro/l5.jpg" alt="מניקוריסטית מחייכת בסטודיו" style="object-position:50% 25%"></figure>
+  </div>
+</section>
+<div class="wrap">
+<section class="topic">
+  <aside><div class="idx">5.1</div><h3>ביטחון עצמי</h3></aside>
+  <div class="body">
+    <p>ביטחון עצמי עוזר לך לסמוך על עצמך ועל החושים שלך, להעז ולקחת סיכונים גם בלי ודאות של מאה אחוז. מי שבטוחה בעצמה לא מפחדת לטעות, ולכן עושה יותר. וכשאת בטוחה במה שיש לך להציע, לקוחות מתחברות אלייך בקלות.</p>
+    <details class="acc"><summary>דברי עם עצמך במראה</summary><div class="in"><p>כמו שיחת עידוד לחברה, רק לעצמך. נשמע מצחיק, אבל זה עובד.</p></div></details>
+    <details class="acc"><summary>חייכי ועמדי זקופה</summary><div class="in"><p>כתפיים לאחור וחיוך משפרים את מצב הרוח, וגורמים לאחרים לקחת אותך ברצינות.</p></div></details>
+    <details class="acc"><summary>הפסיקי להשוות</summary><div class="in"><p>ברשתות כולן מראות רק את הטוב, והרבה מהתמונות ערוכות.</p></div></details>
+    <details class="acc"><summary>שחררי שיפוטיות עצמית</summary><div class="in"><p>אי אפשר לרצות את כולם. מה שלא תלוי בך, שחררי.</p></div></details>
+    <details class="acc"><summary>הקיפי את עצמך במי שעושה לך טוב</summary><div class="in"><p>אנשים מעודדים ומפרגנים, כאלה שמגדילים אותך.</p></div></details>
+  </div>
+</section>
+<section class="topic">
+  <aside><div class="idx">5.2</div><h3>ניהול זמן</h3></aside>
+  <div class="body">
+    <p>ניהול זמן נכון זה לא רק להספיק יותר, אלא ליהנות יותר מהזמן שלך. בפועל, זה בעיקר "ניהול עצמי".</p>
+    <ol>
+      <li>בתחילת כל שבוע: יעדים ומשימות ביומן, אחרי הלקוחות.</li>
+      <li>יומן דיגיטלי (למשל Google Calendar) עם תזכורות.</li>
+      <li>כל ערב, 5 דקות: מה הספקתי, ומה עובר למחר.</li>
+      <li>הפסקות וזמן לעצמך בתוך היום. זה מה שמחזיק אותך לאורך זמן.</li>
+    </ol>
+    <div class="tip"><span class="t">טיפ של סתיו</span>לא הספקת? שכחת? הכל בסדר. שבי עם היומן ותכנני שוב.</div>
+  </div>
+</section>
+<section class="topic" id="l5-business">
+  <aside><div class="idx">5.3</div><h3>העסק הראשון שלך</h3></aside>
+  <div class="body">
+    <p>לפני שמתחילות לקבל לקוחות בתשלום, יש כמה דברים שכדאי לסדר. הם לא מסובכים, ושומרים עלייך.</p>
+    <details class="acc" open><summary>עוסק פטור או עוסק מורשה</summary><div class="in"><p>רוב המניקוריסטיות מתחילות כ<b>עוסק פטור</b>: לא גובים מע״מ, ומתאים להכנסה שנתית עד תקרה שמתעדכנת כל שנה. כשעוברים את התקרה, עוברים לעוסק מורשה. פותחים תיק במס הכנסה, במע״מ ובביטוח לאומי. כדאי לעשות את זה עם רואה חשבון.</p></div></details>
+    <details class="acc"><summary>ביטוח אחריות מקצועית</summary><div class="in"><p>ביטוח שמכסה אותך אם לקוחה נפגעה או טוענת שנפגעה בטיפול. לא יקר, ונותן שקט.</p></div></details>
+    <details class="acc"><summary>רישיון עסק</summary><div class="in"><p>עסק לטיפולי מניקור ופדיקור צריך רישיון עסק מהרשות המקומית, לפי דרישות משרד הבריאות (שיעור 2). בודקות מול העירייה מה נדרש במקום שלך.</p></div></details>
+    <details class="acc"><summary>כמה לגבות בהתחלה</summary><div class="in"><p>בודקות מה המחירים באזור שלך. בהתחלה אפשר מחיר מעט נמוך, לתקופה מוגדרת, ומעלות כשהיד מהירה והתיק מלא. מחשבות גם את עלות החומרים, הזמן והנסיעות.</p></div></details>
+    <details class="acc"><summary>מדיניות ביטולים ללקוחות</summary><div class="in"><p>מחליטות מראש וכותבות בהודעת אישור התור. למשל: ביטול עד 24 שעות לפני התור ללא חיוב. ביטול מאוחר או אי הגעה מחויבים.</p></div></details>
+  </div>
+</section>
+
+<section class="topic" id="l5-marketing">
+  <aside><div class="idx">5.4</div><h3>שיווק ב-2026</h3></aside>
+  <div class="body">
+    <p>אינסטגרם היא כבר לא רק אפליקציה לשיתוף תמונות. רילס הם מקור החשיפה העיקרי. העלו תוכן שנוגע בקהל היעד שלכן ומושך אותו לעמוד.</p>
+    <ul>
+      <li><b>מילות מפתח במקום האשטגים:</b> היום אינסטגרם מחפשת לפי מה שכתוב. כתבו בביוגרפיה ובכיתוב מילים שלקוחות מחפשות: "לק ג׳ל ב[שם העיר]", "מניקור טבעי", "תיקון מבנה".</li>
+      <li><b>פרופיל עסק בגוגל:</b> הדבר הכי חשוב ללקוחות מהאזור. תמונות, שעות, טלפון וביקורות.</li>
+      <li><b>וואטסאפ עסקי:</b> קטלוג, הודעת פתיחה אוטומטית ותשובות מהירות.</li>
+      <li><b>אפליקציית תורים:</b> לקוחות קובעות לבד, מקבלות תזכורת, ופחות ביטולים.</li>
+      <li><b>טיקטוק:</b> אותם סרטונים של הרילס, עוד קהל בחינם.</li>
+      <li><b>המלצות:</b> אחרי כל טיפול מוצלח, שולחות ללקוחה קישור לביקורת בגוגל.</li>
+    </ul>
+    <div class="tip"><span class="t">טיפ של סתיו</span>תהיו עצמכן. אל תנסו להיות סוכנות מכירות. אותנטיות בונה אמון, ואמון מביא לקוחות.</div>
+    <details class="acc"><summary>איך תמתגי את העסק שלך?</summary><div class="in">
+      <p>לקוחות משלמות יותר על מותגים. שאלי את עצמך:</p>
+      <p>מה שלושת הערכים שמגדירים את העסק שלי? (חדשנות, כיף, איכות, יוקרה, מקצועיות, ניקיון)</p>
+      <p>אם העסק שלי היה אדם שנכנס לחדר, מה היו אומרים עליו?</p>
+      <p>אילו צבעים ופונטים מתאימים לערכים שבחרתי?</p>
+      <p>ואז מוודאות שהמקום, הרשתות, וגם את, תואמים לערכים האלה.</p></div></details>
+  </div>
+</section>
+
+<section class="topic">
+  <aside><div class="idx">5.5</div><h3>הצעד הבא</h3></aside>
+  <div class="body">
+    <p><b>הקורס הדיגיטלי: שיווק וניהול העסק.</b> כל מה שקורה מאחורי הקלעים: אינסטגרם וטיקטוק, פרופיל עסק בגוגל, מיתוג, תמחור, לקוחות ראשונות, עוסק פטור, ביטוח, ניהול תורים ועוד. מתנה לבוגרות הקורס.</p>
+    <div class="practice" data-l="5"></div>
+  </div>
+</section>
+</div>
+
+<!-- END -->
+<section class="end">
+  <img src="img/pro/end.jpg" alt="הסטודיו של סתיו שמיר">
+  <div class="wrap"><span class="label" style="color:#DDE3CF">סיימת את החוברת</span><h2>מכאן, זה רק את.</h2></div>
+</section>
+<div class="wrap">
+  <div class="foot">
+    <div>STAV SHAMIR NAIL ACADEMY<br>מוזמנות לפנות בכל שאלה, ולעדכן אותי איך אתן והעסק שלכן</div>
+    <div style="text-align:left"><div class="phone">050-6027171</div><div style="font-size:13px">וואטסאפ · Instagram: stav.shamir1 · TikTok: stavshamir1</div></div>
+  </div>
+  <p class="sources" style="padding-bottom:40px">מקורות למידע הרפואי והחוקי: תקנות רישוי עסקים (תנאי תברואה נאותים לעסקים לא רפואיים לטיפול בגוף האדם), 1992 · <a href="https://www.gov.il/BlobFolder/generalpage/uniform-spec-01-04a/he/01_2026_uniform-spec-01-04a-2026-clean.pdf" target="_blank" rel="noopener">משרד הבריאות, מפרט אחיד 1.4א׳ (2026)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/38164086/" target="_blank" rel="noopener">Contact Dermatitis 2024, יוון</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/38093676/" target="_blank" rel="noopener">Contact Dermatitis 2024, אמסטרדם</a> · <a href="https://www.axios.com/2025/09/09/gel-nail-polish-tpo-eu-ban" target="_blank" rel="noopener">איסור TPO באיחוד האירופי (2025)</a></p>
+</div>
+
+</div>
+
+<script>
+/* ---- כאן מוסיפים קישורים לסרטונים כשהם מוכנים ----
+   קובץ שהועלה לחוברת:  tools:{src:"video/tools.mp4"}
+   סרטון ביוטיוב:        tools:{url:"https://youtu.be/..."} */
+const VIDEOS={};
+/* הקישור לאתר גלאמור (כשסתיו תשלח אותו) */
+const GLAMOUR_URL="https://glamourshop.co.il/";
+
+(()=>{
+const $=s=>document.querySelector(s);
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+
+/* progress + drawer */
+const prog=$('#prog');
+addEventListener('scroll',()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight||1)*100).toFixed(1)+'%'},{passive:true});
+const dr=$('#drawer'),mb=$('#menuBtn');
+const openD=o=>{dr.hidden=!o;mb.setAttribute('aria-expanded',o)};
+mb.onclick=()=>openD(true);$('#scrim').onclick=()=>openD(false);
+dr.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>openD(false)));
+addEventListener('keydown',e=>{if(e.key==='Escape')openD(false)});
+
+/* glamour link */
+if(GLAMOUR_URL){const g=document.getElementById("glamLink");g.href=GLAMOUR_URL;g.hidden=false;}
+
+/* copy buttons */
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',()=>{const el=document.getElementById(b.dataset.t);const txt=el.textContent;
+  const done=()=>{const o=b.textContent;b.textContent='הועתק ✓';setTimeout(()=>b.textContent=o,1600)};
+  try{navigator.clipboard.writeText(txt).then(done).catch(()=>{const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r)})}catch(e){const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r)}}));
+
+/* marquee */
+const topics=['אנטומיית הציפורן','מניקור מכשירי','שיוף צורה','מריחה צמודה','הסרת ג׳ל','חיטוי ועיקור','תיקון מבנה','בליק ואפקס','אלרגיה ו-HEMA','TPO','צילום עבודות'];
+$('#band').innerHTML=[...topics,...topics].map(t=>'<span>'+t+'</span>').join('');
+
+/* shapes */
+const S=[
+ ['מרובע','קצה ישר ופינות מוגדרות. מראה נקי ומודרני, מתאים לציפורן רחבה.',[1,1,1]],
+ ['מרובע עגול','כמו מרובע, עם פינות רכות שלא נתפסות. נוח מאוד ליום-יום.',[1,1,1]],
+ ['אובאלי','מאריך את האצבע ומחמיא כמעט לכל יד.',[1,1,1]],
+ ['עגול','עוקב אחרי קו האצבע. עמיד, מושלם לציפורניים קצרות.',[1,1,0]],
+ ['שקד','צר ואלגנטי, מתחדד לקצה מעוגל.',[0,0,1]],
+ ['בלרינה','צדדים מתחדדים וקצה ישר. לא מתאימה לציפורן טבעית: רק בבנייה, ארוכה ורחבה מספיק.',[0,0,0],1],
+ ['שפיץ / סטילטו','מתחדד לנקודה. לא מתאים לציפורן טבעית: רק בבנייה, ארוכה ורחבה מספיק.',[0,0,0],1]
+];
+const tb=$('#shapeTable tbody');
+tb.innerHTML=S.map(s=>'<tr><td><b>'+s[0]+'</b></td><td>'+s[1]+'</td>'+(s[3]?'<td colspan="3" style="color:var(--warn);font-weight:600">רק בבנייה</td>':s[2].map(v=>'<td class="'+(v?'yes':'no')+'">'+(v?'מתאים':'—')+'</td>').join(''))+'</tr>').join('');
+const rows=[...tb.rows];
+$('#lenSeg').querySelectorAll('button').forEach(b=>b.onclick=()=>{
+  $('#lenSeg').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  rows.forEach((r,i)=>{const ok=b.dataset.l==='all'||S[i][2][+b.dataset.l];r.classList.toggle('dim',!ok);r.classList.toggle('hit',b.dataset.l!=='all'&&!!ok)});
+});
+$('#shapeVideos').innerHTML=S.map((s,i)=>'<a class="video" data-v="shape'+i+'"><span class="soon">בקרוב</span><span class="play"></span><b>שיוף '+s[0]+'</b><small>1-2 דק׳</small></a>').join('');
+
+/* videos: fill real ones when VIDEOS has them; hide the rest from students */
+document.querySelectorAll('.video[data-v]').forEach(v=>{
+  const d=VIDEOS[v.dataset.v];if(!d){v.remove();return;}
+  v.querySelector('.soon')?.remove();
+  if(d.src){const el=document.createElement('video');el.src=d.src;el.controls=true;el.preload='metadata';el.playsInline=true;v.prepend(el);v.querySelector('.play')?.remove();}
+  else if(d.url){v.href=d.url;v.target='_blank';v.rel='noopener';}
+});
+document.querySelectorAll('.videos').forEach(g=>{if(!g.querySelector('.video')){const w=g.previousElementSibling;if(w&&w.classList.contains('watch'))w.remove();g.remove();}});
+
+/* steppers */
+document.querySelectorAll('.stepper').forEach(st=>{
+  const data=JSON.parse(st.dataset.steps);let cur=0;
+  st.innerHTML='<ol class="steps">'+data.map((d,i)=>'<li><button data-i="'+i+'">'+d[0]+'</button></li>').join('')+'</ol><div class="stepv"><div class="big"></div><h4></h4><p></p><div class="stepnav"><button class="btn" data-m="-1">הקודם</button><button class="btn" data-m="1">הבא</button></div></div>';
+  const show=i=>{cur=(i+data.length)%data.length;st.querySelectorAll('.steps button').forEach((b,j)=>b.setAttribute('aria-pressed',j===cur));
+    st.querySelector('.big').textContent=String(cur+1).padStart(2,'0');st.querySelector('h4').textContent=data[cur][0];const p=st.querySelector('.stepv p');p.textContent=data[cur][1];p.style.animation='none';p.offsetWidth;p.style.animation='';};
+  st.querySelectorAll('.steps button').forEach(b=>b.onclick=()=>show(+b.dataset.i));
+  st.querySelectorAll('.stepnav button').forEach(b=>b.onclick=()=>show(cur+(+b.dataset.m)));
+  show(0);
+});
+
+/* practice: quiz + checklist + notes per lesson */
+const P={
+ 1:{q:[['איפה נמצא המטריקס?',['בקצה החופשי','מתחת לעור, בבסיס הציפורן','מתחת להיפוניקיום'],1,'המטריקס הוא שורש הציפורן, מתחת לעור.'],
+       ['איזה גריט הכי מתאים לציפורן טבעית?',['100','180','80'],1,'180. ככל שהמספר גבוה יותר, הפצירה עדינה יותר.'],
+       ['הראש מסתובב ימינה. לאיזה כיוון עובדים?',['מימין לשמאל','משמאל לימין'],0,'ראש שמסתובב ימינה: עובדים מימין לשמאל.'],
+       ['לקוחה עם ציפורניים קצרות מבקשת שפיץ. מה עושים?',['עושות מה שהיא מבקשת','מסבירות ומציעות צורה שמתאימה לקצרות'],1,'צר וקצר = לא הולך!'],
+       ['איזה טופ הכי מתאים לצבע בהיר?',['קלאסי עם ניטרול','ללא ניטרול','מאט'],1,'טופ ללא ניטרול לא מתלכלך ולא סופג צבע.']],
+    c:['אני מזהה את כל חלקי הציפורן','אני בוחרת צורה לפי אורך הציפורן','אני מכוונת את המכונה לפי הצד','אני מורחת צמוד בשתי שכבות','אני מסירה ג׳ל בלי לפגוע בציפורן']},
+ 2:{q:[['מה ההבדל בין חיטוי לעיקור?',['אין הבדל','עיקור משמיד גם נבגים, חיטוי לא','חיטוי חזק יותר'],1,'רק עיקור משמיד הכל, כולל נבגים.'],
+       ['מספריים לקוטיקולה צריכים:',['חיטוי בלבד','עיקור','שטיפה במים'],1,'כל כלי חותך עובר עיקור.'],
+       ['כמה זמן בתנור חום יבש, לפי התקנות?',['10 דקות ב-120°C','שעה לפחות ב-170°C','5 דקות ב-60°C'],1,'170°C, שעה לפחות.'],
+       ['סטריליזטור קוורץ הוא:',['מעקר כלים','לא מעקר, ואין צורך בו'],1,'הוא לא מגיע לטמפרטורה הנדרשת.']],
+    c:['אני יודעת את ההבדל בין ניקוי, חיטוי ועיקור','אני יודעת את סדר העיקור החם','יש לי שני סטים של כלים','אני מכירה את דרישות החוק']},
+ 3:{q:[['מה משתנה בין מבנה למבנה?',['הקוטיקולה','האפקס','הקצה החופשי'],1,'הקוטיקולה והקצה תמיד דקים. רק האפקס משתנה.'],
+       ['בליק עגול וסימטרי אומר ש:',['התיקון נכון','צריך עוד בייס','הג׳ל לא התייבש'],0,'בליק סימטרי = מבנה נכון.'],
+       ['ציפורן מתרוממת עם שטף דם:',['מתקנות בבייס','לא מטפלות, מפנות לרופא'],1,'לא מטפלות.'],
+       ['כמה מהבייס הישן מסירים לפני תיקון?',['50%','כ-95%','לא מסירים'],1,'כ-95%, כדי ליצור אחידות.']],
+    c:['אני עושה תיקון מבנה ב-5 שלבים','אני מזהה את 4 המבנים','אני מוצאת את האפקס','אני משלימה ציפורן בטיפס','אני מצלמת עבודה נקייה']},
+ 4:{q:[['מה הגורם העיקרי לאלרגיה לג׳ל?',['ג׳ל יבש','מגע של ג׳ל לא מיובש עם העור','צבע כהה'],1,'ג׳ל רטוב על העור.'],
+       ['אלרגיה ל-HEMA:',['עוברת אחרי חודש','נשארת לכל החיים'],1,'היא לא עוברת.'],
+       ['מה זה TPO?',['רכיב שמקשה את הג׳ל במנורה','סוג של טופ','מחלת ציפורניים'],0,'פוטואיניציאטור, שנאסר באיחוד האירופי ב-2025.'],
+       ['לקוחה עם פס כהה חדש בציפורן:',['שמות ג׳ל כהה מעל','ממליצות לבדוק אצל רופא עור'],1,'רק רופא עור יכול לבדוק.'],
+       ['כל כמה זמן מחדשים ג׳ל?',['שבוע','כ-3 שבועות','חודשיים'],1,'כ-3 שבועות.']],
+    c:['אני עובדת נקי, בלי זליגות','אני משתמשת במנורה שמתאימה לג׳ל','אני יודעת מתי לא מטפלים','אני מכירה את 10 שלבי העבודה']},
+ 5:{q:[],c:['קבעתי לעצמי 3 יעדים לחודש הקרוב','יש לי יומן עם תזכורות','התחלתי את הקורס הדיגיטלי']}
+};
+document.querySelectorAll('.practice').forEach(box=>{
+  const l=box.dataset.l,d=P[l];let html='';
+  if(d.q.length)html+='<div class="quiz">'+d.q.map((q,i)=>'<div class="q" data-i="'+i+'"><h4>'+(i+1)+'. '+q[0]+'</h4><div class="opts">'+q[1].map((o,j)=>'<button class="opt" data-j="'+j+'">'+o+'</button>').join('')+'</div><div class="why" aria-live="polite"></div></div>').join('')+'<p class="score" style="margin-top:18px"></p></div>';
+  html+='<div class="duo"><div><h4 style="margin-bottom:6px">מה אני כבר יודעת</h4><div class="checks">'+d.c.map((c,i)=>'<label class="check"><input type="checkbox" id="c'+l+'_'+i+'"><span>'+c+'</span></label>').join('')+'</div></div><div><h4 style="margin-bottom:10px">ההערות שלי</h4><textarea id="n'+l+'" aria-label="ההערות שלי"></textarea><div class="saved"></div></div></div>';
+  if(l!=='5')html+='<div><h4 style="margin-bottom:6px">יומן תרגול בבית</h4><div class="scroll-x"><table class="log"><thead><tr><th>תאריך</th><th>על מי תרגלתי</th><th>מה תרגלתי</th><th>מה לשפר</th></tr></thead><tbody>'+[0,1,2,3].map(r=>'<tr>'+[0,1,2,3].map(c=>'<td><input id="lg'+l+'_'+r+'_'+c+'" aria-label="יומן תרגול"></td>').join('')+'</tr>').join('')+'</tbody></table></div></div>';
+  if(l!=='5'){const ST=['הסרת ג׳ל ישן','החלקת בייס, פתיחת סיבים ושיוף צורה','דחיפה וניתוק העור','מניקור מכשירי','גזירת קוטיקולה','ניטרול','פריימר, בייס ותיקון מבנה','מריחת צבע (2 שכבות)','טופ','שטיפת ידיים וצילום'];
+    html+='<div><h4 style="margin-bottom:4px">מעקב זמנים</h4><p class="muted" style="font-size:14.5px;margin-bottom:8px">כמה דקות לקח לך כל שלב? כתבי בכל תרגול, וראי איך את משתפרת.</p><div class="scroll-x"><table class="log tm"><thead><tr><th>שלב</th>'+[1,2,3,4].map(c=>'<th>תרגול '+c+'</th>').join('')+'</tr></thead><tbody>'+ST.map((t,r)=>'<tr><td style="padding:8px 4px;white-space:nowrap">'+(r+1)+'. '+t+'</td>'+[0,1,2,3].map(c=>'<td><input inputmode="numeric" placeholder="דק׳" id="tm'+l+'_'+r+'_'+c+'" aria-label="דקות"></td>').join('')+'</tr>').join('')+'<tr><td style="padding:10px 4px;font-weight:600">סה״כ</td>'+[0,1,2,3].map(c=>'<td style="font-weight:600" id="tot'+l+'_'+c+'">—</td>').join('')+'</tr></tbody></table></div></div>';}
+  box.innerHTML=html;
+  const tot=()=>{for(let c=0;c<4;c++){let sum=0,any=false;for(let r=0;r<10;r++){const v=parseFloat((box.querySelector('#tm'+l+'_'+r+'_'+c)||{}).value);if(!isNaN(v)){sum+=v;any=true}}const el=box.querySelector('#tot'+l+'_'+c);if(el)el.textContent=any?(sum>=60?Math.floor(sum/60)+' שע׳ '+(sum%60)+' דק׳':sum+' דק׳'):'—'}};
+  box.querySelectorAll('.tm input').forEach(inp=>inp.addEventListener('input',tot));
+  box.querySelectorAll('.log input').forEach(inp=>{inp.value=store.get('ssa-'+inp.id)||'';inp.addEventListener('input',()=>store.set('ssa-'+inp.id,inp.value))});
+  tot();
+  const right=new Set();
+  box.querySelectorAll('.q').forEach(qe=>{const q=d.q[+qe.dataset.i];qe.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+    qe.querySelectorAll('.opt').forEach(x=>x.classList.remove('wrong'));
+    if(+b.dataset.j===q[2]){b.classList.add('right');qe.querySelector('.why').textContent='נכון. '+q[3];right.add(qe.dataset.i)}
+    else{b.classList.add('wrong');qe.querySelector('.why').textContent='לא בדיוק, נסי שוב.'}
+    box.querySelector('.score').textContent=right.size===d.q.length?'כל הכבוד, ענית נכון על הכל!':'ענית נכון על '+right.size+' מתוך '+d.q.length;
+  })});
+  const key='ssa-l'+l;let saved=[];try{saved=JSON.parse(store.get(key+'-c')||'[]')}catch(e){}
+  const ins=[...box.querySelectorAll('.checks input')];ins.forEach((x,i)=>x.checked=saved.includes(i));
+  const meter=()=>{const n=ins.filter(x=>x.checked).length;$('#m'+l).style.width=(n/ins.length*100)+'%';$('#m'+l+'t').textContent=n+' מתוך '+ins.length+' סומנו'};
+  box.querySelector('.checks').addEventListener('change',()=>{store.set(key+'-c',JSON.stringify(ins.map((x,i)=>x.checked?i:-1).filter(i=>i>=0)));meter()});meter();
+  const ta=box.querySelector('textarea');ta.value=store.get(key+'-n')||'';let tm;
+  ta.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(()=>{store.set(key+'-n',ta.value);box.querySelector('.saved').textContent='נשמר במכשיר שלך'},500)});
+});
+})();
+</script>
+
+</body>
+</html>
